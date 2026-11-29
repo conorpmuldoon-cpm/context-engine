@@ -1,0 +1,60 @@
+{
+  "record_id": "CTX-NEWS-2026-00338",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/opinion/2026/11/syracuse-school-leaders-need-to-feel-the-heat-over-bloated-administration-editorial-board-opinion.html",
+  "publication_date": "2026-11-29",
+  "capture_date": "2026-11-29T20:09:09Z",
+  "title": "Syracuse school leaders need to feel the heat over bloated administration (Editorial Board Opinion)",
+  "summary": "Editorial opinion criticizing Syracuse City School District leadership for adding expensive administrative titles (costing $4,000-$12,000 per position) without demonstrated value. Advocates for increased accountability and scrutiny of district's administrative spending and payroll practices.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "budget",
+    "payroll",
+    "leadership-change",
+    "transparency",
+    "escalating",
+    "constituent-complaints",
+    "advocacy"
+  ],
+  "department_refs": [
+    "Syracuse City School District"
+  ],
+  "entity_refs": [
+    {
+      "name": "Syracuse City School District",
+      "type": "organization",
+      "canonical_id": "ORG-SCSD"
+    },
+    {
+      "name": "Editorial Board",
+      "type": "organization",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Editorial board applying public pressure on school district administration regarding budget allocation decisions and administrative bloat; signals potential constituent concerns about district fiscal management and priorities.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on school district, not city operations, but represents significant public scrutiny of government administration spending",
+    "Dollar amounts represent cost-of-living increases tied to title changes rather than new positions",
+    "No specific administrative names mentioned; criticism is structural/systemic",
+    "Potential relevance to city's broader workforce and payroll transparency initiatives",
+    "Opinion piece rather than factual reporting; reflects editorial position on accountability",
+    "Enriched by Claude (claude-haiku-4-5-20251001)",
+    "Tag warning: Unknown tag 'advocacy' not in taxonomy"
+  ],
+  "last_relevance_update": null
+}
