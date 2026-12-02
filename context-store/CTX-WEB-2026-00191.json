@@ -1,0 +1,73 @@
+{
+  "record_id": "CTX-WEB-2026-00191",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/City-News/City-2026/2026-12-01-Mayors-Office-News-137-PM",
+  "publication_date": "2026-12-01",
+  "capture_date": "2026-12-02T10:47:44Z",
+  "title": "City of Syracuse to Host the Comprehensive Plan Open House Dec 8.",
+  "summary": "City of Syracuse and Downtown Committee of Syracuse are hosting a public open house on December 8, 2026 to gather community input on the Comprehensive Plan 2050 and Downtown Vision & Strategic Action Plan. The event at the Atrium Building (2 S Clinton St) runs 5-7 p.m. and invites residents, businesses, and stakeholders to review project progress and provide feedback. Draft comprehensive plan expected spring 2027, final draft summer 2027.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "initiative-launch",
+    "land-use",
+    "economic-development",
+    "business-community",
+    "residents",
+    "capital-planning",
+    "sustainability",
+    "transparency",
+    "intergovernmental"
+  ],
+  "department_refs": [
+    "Department of Permits and Development",
+    "Office of Communications"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "Merike Treier",
+      "type": "person",
+      "canonical_id": "PERSON-MERIKE-TREIER"
+    },
+    {
+      "name": "Downtown Committee of Syracuse",
+      "type": "organization",
+      "canonical_id": "ORG-DCS"
+    },
+    {
+      "name": "New York State Department of State",
+      "type": "organization",
+      "canonical_id": "ORG-NYSDS"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Mayor Owens publicly champions comprehensive planning and community engagement as foundational to Syracuse's future development. Strong executive endorsement of participatory planning processes.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Author listed as 'Unknown' in metadata but content attributed to Mayor's Office/Communications",
+    "Department extracted as 'Department of Permits and Development' from URL structure; may need validation for canonical naming",
+    "No budget dollar amounts mentioned; project funded by NYS Environmental Protection Fund (Title 11)",
+    "Event date December 8, 2026 is future-dated relative to press release publication (December 1, 2026)",
+    "Downtown Vision & Strategic Action Plan positioned as component feeding into broader Comprehensive Plan 2050",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
