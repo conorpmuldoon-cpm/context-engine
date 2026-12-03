@@ -1,0 +1,57 @@
+{
+  "record_id": "CTX-NEWS-2026-00341",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/micron/2026/12/watch-video-showing-how-micron-is-building-its-massive-chip-factories-in-central-ny.html",
+  "publication_date": "2026-12-03",
+  "capture_date": "2026-12-03T14:45:53Z",
+  "title": "Watch video showing how Micron is building its massive chip factories in Central NY",
+  "summary": "Micron Technology is constructing its first of potentially four memory chip manufacturing facilities in Clay, NY, representing a major economic development initiative for Central New York. The article highlights infrastructure and industrial expansion that will likely drive workforce development and tax revenue opportunities for the region.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "economic-development",
+    "infrastructure",
+    "business-community",
+    "workforce-development",
+    "federal-programs",
+    "tax-revenue"
+  ],
+  "department_refs": [
+    "Office of the Chief Innovation Officer"
+  ],
+  "entity_refs": [
+    {
+      "name": "Micron Technology",
+      "type": "organization",
+      "canonical_id": "ORG-MICRON"
+    },
+    {
+      "name": "Glenn Coin",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Major semiconductor manufacturing investment signals state and federal economic development priorities; positions Syracuse/Central NY as advanced manufacturing hub. Aligns with infrastructure modernization and job creation objectives.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "No dollar amounts specified in article; CIO should seek supplementary PILOT or incentive documentation",
+    "Clay, NY location is Onondaga County; intergovernmental coordination with town/county likely required",
+    "Video content referenced but not accessible to text analysis; recommend viewing for permitting and staging implications",
+    "PROVISIONAL tag 'advanced-manufacturing' would enhance categorization if added to available tags",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

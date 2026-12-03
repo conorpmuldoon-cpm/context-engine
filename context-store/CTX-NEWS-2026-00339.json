@@ -1,0 +1,67 @@
+{
+  "record_id": "CTX-NEWS-2026-00339",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/news/2026/12/hudson-valley-town-clerk-husband-accused-of-stealing-from-target.html",
+  "publication_date": "2026-12-03",
+  "capture_date": "2026-12-03T14:45:45Z",
+  "title": "Hudson Valley town clerk, husband accused of stealing from Target",
+  "summary": "A Marlborough town clerk and her husband (former county legislator and current building inspector) were arrested on November 23, 2026, following a loss-prevention investigation for allegedly stealing merchandise from a Target store in Newburgh. This incident involves two public officials and raises questions about governance oversight and conduct standards for municipal employees.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "crime-data",
+    "civil-service",
+    "investigation",
+    "leadership-change",
+    "PROVISIONAL:ethics-violation"
+  ],
+  "department_refs": [
+    "Town Clerk Office",
+    "Building Inspection Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "Colleen Corcoran",
+      "type": "person",
+      "canonical_id": "PERSON-COLLEEN-CORCORAN"
+    },
+    {
+      "name": "Tom Corcoran",
+      "type": "person",
+      "canonical_id": "PERSON-TOM-CORCORAN"
+    },
+    {
+      "name": "Marlborough Town",
+      "type": "organization",
+      "canonical_id": "ORG-MARLBOROUGH-TOWN"
+    },
+    {
+      "name": "Target",
+      "type": "organization",
+      "canonical_id": "ORG-TARGET"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Criminal allegations against sitting municipal officials (town clerk and building inspector) may trigger public oversight of internal controls, conflict-of-interest policies, and municipal hiring/retention practices.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is geographically outside Syracuse (Hudson Valley/Newburgh), but flagged as potentially relevant to municipal governance patterns and civil-service conduct standards",
+    "No direct Syracuse impact or departmental connection identified",
+    "Incident occurred Nov 23, 2026; article published Dec 3, 2026",
+    "No dollar amounts or financial impact quantified in article",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

@@ -1,0 +1,84 @@
+2026-12-03 14:45:39,104 [INFO] ============================================================
+2026-12-03 14:45:39,105 [INFO] News Scanner starting
+2026-12-03 14:45:39,106 [INFO] Fetching: Syracuse.com Politics
+2026-12-03 14:45:39,539 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-03 14:45:39,540 [INFO] Fetching: Syracuse.com Government
+2026-12-03 14:45:39,852 [INFO]   0 new articles from Syracuse.com Government
+2026-12-03 14:45:39,853 [INFO] Fetching: Syracuse.com Local
+2026-12-03 14:45:40,077 [INFO]   0 new articles from Syracuse.com Local
+2026-12-03 14:45:40,077 [INFO] Fetching: Syracuse.com Main
+2026-12-03 14:45:40,418 [INFO]   0 new articles from Syracuse.com Main
+2026-12-03 14:45:40,418 [INFO] Total unique articles across all feeds: 50
+2026-12-03 14:45:40,418 [INFO] New articles (not previously processed): 50
+2026-12-03 14:45:40,461 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day boys indoor track athletes poll: Lucky R
+2026-12-03 14:45:40,461 [DEBUG]   Filtered (not relevant): Save up to $70 on The North Face Jackets during REI’s Cyber Week Sale
+2026-12-03 14:45:40,462 [DEBUG]   Filtered (not relevant): Skill Shot arcade closing after nearly 5 years in Mattydale
+2026-12-03 14:45:40,462 [INFO]   Relevant: Hudson Valley town clerk, husband accused of stealing from Target
+2026-12-03 14:45:40,462 [DEBUG]     → Keywords: building inspector
+2026-12-03 14:45:45,449 [INFO]     Saved: CTX-NEWS-2026-00339 → CTX-NEWS-2026-00339.json
+2026-12-03 14:45:45,450 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day girls indoor track athletes poll: Lucky 
+2026-12-03 14:45:45,451 [DEBUG]   Filtered (not relevant): A small plane slammed into a home southeast of Dallas on Wednesday — here's what
+2026-12-03 14:45:45,451 [DEBUG]   Filtered (not relevant): Drivers now face fines if Syracuse’s newest school zone cameras catch them speed
+2026-12-03 14:45:45,452 [DEBUG]   Filtered (not relevant): Miss Manners: Can people not go one meal without taking out their cellphone?
+2026-12-03 14:45:45,452 [DEBUG]   Filtered (not relevant): NY tore down its Thruway tollbooths. This senator wants them back.
+2026-12-03 14:45:45,452 [DEBUG]   Filtered (not relevant): Pickup crashes head-on into Southern Tier school bus; 3 hurt
+2026-12-03 14:45:45,453 [DEBUG]   Filtered (not relevant): Not a funk: Inside the Bills' answer to Josh Allen's rough stretch
+2026-12-03 14:45:45,453 [DEBUG]   Filtered (not relevant): The 10 biggest Syracuse weather stories of the past 25 years
+2026-12-03 14:45:45,453 [DEBUG]   Filtered (not relevant): What 25 years of Syracuse weather tell us about our changing climate (Guest Opin
+2026-12-03 14:45:45,454 [INFO]   Relevant: Streamer went rafting in a raging L.A. River. Now police are investigating
+2026-12-03 14:45:45,454 [DEBUG]     → Departments: Department of Human Resources, Syracuse Fire Department
+2026-12-03 14:45:49,341 [INFO]     Saved: CTX-NEWS-2026-00340 → CTX-NEWS-2026-00340.json
+2026-12-03 14:45:49,342 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day boys basketball wrap-up: Season outlooks
+2026-12-03 14:45:49,342 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day girls basketball wrap-up: Season outlook
+2026-12-03 14:45:49,342 [DEBUG]   Filtered (not relevant): UGG’s cult-favorite platform boots just got a serious Amazon price cut — up to 3
+2026-12-03 14:45:49,343 [DEBUG]   Filtered (not relevant): Spotify Wrapped can now find a stranger who shares your taste in music
+2026-12-03 14:45:49,343 [DEBUG]   Filtered (not relevant): No starting QB, no problem: Meet the Dolgeville football team back to the Dome c
+2026-12-03 14:45:49,344 [INFO]   Relevant: Watch video showing how Micron is building its massive chip factories in Central
+2026-12-03 14:45:49,344 [DEBUG]     → Entities: Micron Technology
+2026-12-03 14:45:53,572 [INFO]     Saved: CTX-NEWS-2026-00341 → CTX-NEWS-2026-00341.json
+2026-12-03 14:45:53,572 [DEBUG]   Filtered (not relevant): 5 key Social Security changes for 2027: Some mean more money for retirees
+2026-12-03 14:45:53,573 [DEBUG]   Filtered (not relevant): Inside Business Matters: Taxes on billionaires, growth at a local quarry
+2026-12-03 14:45:53,573 [DEBUG]   Filtered (not relevant): Trump’s former press advisor to have 2nd brain surgery
+2026-12-03 14:45:53,573 [DEBUG]   Filtered (not relevant): Rematch at the Dome: Everything you need to know about CBA Syracuse vs. CBA Alba
+2026-12-03 14:45:53,574 [DEBUG]   Filtered (not relevant): Section III boys swimming and diving leaders as of Dec. 3
+2026-12-03 14:45:53,574 [DEBUG]   Filtered (not relevant): Amazon drone makes its delivery, then things go very wrong over a neighborhood
+2026-12-03 14:45:53,574 [DEBUG]   Filtered (not relevant): A long-overdue return to Mitsuba in Camillus reveals a local gem still going str
+2026-12-03 14:45:53,575 [DEBUG]   Filtered (not relevant): Muskie hunter hauls in 50-pound St. Lawrence River monster
+2026-12-03 14:45:53,575 [DEBUG]   Filtered (not relevant): Liverpool's Bagel Bagel expands to Syracuse's West Side
+2026-12-03 14:45:53,576 [DEBUG]   Filtered (not relevant): 2 travelers arrested after hundreds of wild animals found in Peru luggage
+2026-12-03 14:45:53,576 [DEBUG]   Filtered (not relevant): Section III high school sports schedule for Dec. 3
+2026-12-03 14:45:53,576 [DEBUG]   Filtered (not relevant): Numbers crunching: 5 key stats or facts from Syracuse’s win at Oklahoma
+2026-12-03 14:45:53,577 [DEBUG]   Filtered (not relevant): Remaining GOP legislators furious after Dems cut longtime aide position
+2026-12-03 14:45:53,577 [DEBUG]   Filtered (not relevant): ‘General Hospital’ star’s cause of death revealed
+2026-12-03 14:45:53,577 [DEBUG]   Filtered (not relevant): Panda Express is handing out free crochet kits Saturday — here's how to snag one
+2026-12-03 14:45:53,578 [DEBUG]   Filtered (not relevant): CNY weather: Mild Thursday gives way to rain and gusty winds Friday
+2026-12-03 14:45:53,578 [DEBUG]   Filtered (not relevant): Classic rock band has no plans to retire after nearly 50 years, singer says
+2026-12-03 14:45:53,578 [DEBUG]   Filtered (not relevant): Syracuse football signed Fran Brown’s lowest-ranked class. Here’s why that might
+2026-12-03 14:45:53,579 [DEBUG]   Filtered (not relevant): Say goodbye: Once-popular cookie chain shutters over 70 stores
+2026-12-03 14:45:53,579 [DEBUG]   Filtered (not relevant): Outback Steakhouse just closed 10 restaurants — here's every state that was hit
+2026-12-03 14:45:53,579 [DEBUG]   Filtered (not relevant): Millions of Americans could get up to $280 from settlement
+2026-12-03 14:45:53,580 [INFO]   Relevant: Syracuse University seeks to host a presidential primary debate before 2028 elec
+2026-12-03 14:45:53,580 [DEBUG]     → Entities: Syracuse University
+2026-12-03 14:45:58,113 [INFO]     Saved: CTX-NEWS-2026-00342 → CTX-NEWS-2026-00342.json
+2026-12-03 14:45:58,114 [DEBUG]   Filtered (not relevant): Today’s horoscope: Virgo - Keep tabs on who does what (Dec. 3, 2026)
+2026-12-03 14:45:58,114 [DEBUG]   Filtered (not relevant): Dear Doctor: What's behind that burning feeling after a shot
+2026-12-03 14:45:58,115 [DEBUG]   Filtered (not relevant): Dear Abby: How can I improve my conversation skills for professional events?
+2026-12-03 14:45:58,115 [DEBUG]   Filtered (not relevant): Beloved actress had PTSD her ‘whole childhood’ after mother’s shocking death
+2026-12-03 14:45:58,116 [DEBUG]   Filtered (not relevant): Skip the muddy tree farm this year — Home Depot already did the hard part for yo
+2026-12-03 14:45:58,116 [DEBUG]   Filtered (not relevant): Asking Eric: Couple friends' marriage has been rocky. Is it odd that only the hu
+2026-12-03 14:45:58,116 [DEBUG]   Filtered (not relevant): The Trader Joe's tote bag drop everyone is talking about just hit stores in stun
+2026-12-03 14:45:58,117 [DEBUG]   Filtered (not relevant): West Genesee boys hockey knocks off Skaneateles in Icebreaker Classic championsh
+2026-12-03 14:45:58,118 [INFO] News Scanner Run — 2026-12-03 14:45
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 4
+Filtered (not relevant): 46
+Errors: 0
+
+New records:
+  • Hudson Valley town clerk, husband accused of stealing from Target
+  • Streamer went rafting in a raging L.A. River. Now police are investigating
+  • Watch video showing how Micron is building its massive chip factories in Central
+  • Syracuse University seeks to host a presidential primary debate before 2028 elec
+

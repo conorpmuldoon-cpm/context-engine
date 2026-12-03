@@ -1,0 +1,54 @@
+{
+  "record_id": "CTX-NEWS-2026-00340",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/us-news/2026/12/streamer-rafted-down-a-raging-la-river-now-he-could-get-a-massive-rescue-bill.html",
+  "publication_date": "2026-12-03",
+  "capture_date": "2026-12-03T14:45:49Z",
+  "title": "Streamer went rafting in a raging L.A. River. Now police are investigating",
+  "summary": "A content creator's viral rafting stunt on the Los Angeles River during a storm prompted a massive emergency response involving 100+ personnel and two helicopters. This out-of-jurisdiction incident illustrates risks associated with high-visibility social media stunts and potential cost-recovery mechanisms for emergency services.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "emergency-services",
+    "fire",
+    "investigation",
+    "trending",
+    "escalating"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Los Angeles Fire Department",
+      "type": "organization",
+      "canonical_id": "ORG-LAFD"
+    },
+    {
+      "name": "NBC Los Angeles",
+      "type": "organization",
+      "canonical_id": "ORG-NBC-LA"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Investigation into emergency resource misuse and potential financial liability for frivolous activities that trigger large-scale rescue operations",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is geographically out-of-jurisdiction (Los Angeles, not Syracuse)",
+    "Mechanical extraction incorrectly identified 'Syracuse Fire Department' and 'Department of Human Resources' — these do not appear in article content",
+    "No direct Syracuse policy or operational relevance detected",
+    "May be relevant for CIO review regarding social media risk management, digital accountability, or emergency response coordination protocols",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
