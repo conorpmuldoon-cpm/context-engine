@@ -1,0 +1,75 @@
+{
+  "record_id": "CTX-WEB-2026-00192",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/Traffic-Infrastructure-News/Traffic-Infrastructure-2026/2026-12-02-Infrastructure-News-415PM",
+  "publication_date": "2026-12-02",
+  "capture_date": "2026-12-03T15:02:13Z",
+  "title": "City of Syracuse Announces Fines Begin for School Zone Speed Cameras",
+  "summary": "City of Syracuse activated ten school zone speed cameras on November 1, 2026, with a 30-day warning period. Beginning December 1, violating drivers now face $50 fines ($25 late penalty), enforced across ten school locations citywide. The program aligns with Vision Zero public safety goals and represents a policy shift from warning to enforcement phase.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "code-enforcement",
+    "infrastructure",
+    "initiative-launch",
+    "policy-change",
+    "public-safety-commission",
+    "residents",
+    "roads-bridges",
+    "transportation",
+    "vision-zero"
+  ],
+  "department_refs": [
+    "Office of Communications"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "City of Syracuse",
+      "type": "organization",
+      "canonical_id": "ORG-SYRACUSE"
+    },
+    {
+      "name": "New York State",
+      "type": "organization",
+      "canonical_id": "ORG-NYS"
+    },
+    {
+      "name": "School Zone Traffic Enforcement (SZTE) Program",
+      "type": "system",
+      "canonical_id": "SYS-SZTE"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "procedural",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Administration prioritizes traffic safety enforcement in school zones; phase transition from warning to penalty signals commitment to Vision Zero implementation and child safety in educational corridors.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [
+    "DEDUP-CTX-WEB-2026-00191"
+  ],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Author listed as 'Unknown'—typical for official city announcements",
+    "No specific department attributed; likely multi-department coordination (Traffic/Transportation + Communications)",
+    "Fine amounts set by NYS, not city discretion—important policy constraint",
+    "Geographic distribution across 10 schools suggests citywide rollout, not pilot phase",
+    "30-day warning period represents standard practice in automated enforcement deployment",
+    "Enriched by Claude (claude-haiku-4-5-20251001)",
+    "Potential duplicate of CTX-WEB-2026-00191 — linked for review"
+  ],
+  "last_relevance_update": null
+}
