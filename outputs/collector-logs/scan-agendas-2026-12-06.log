@@ -1,0 +1,26 @@
+2026-12-06 20:49:57,681 [INFO] === Agenda Scanner  — 2026 ===
+2026-12-06 20:49:57,682 [INFO] Already processed: 15 agendas
+2026-12-06 20:49:57,737 [INFO] Fetching agenda listing page for 2026...
+2026-12-06 20:50:02,561 [INFO]   Found 16 meeting page(s) for 2026
+2026-12-06 20:50:05,884 [DEBUG]   Common Council Regular Meeting (2026-10-26): already processed
+2026-12-06 20:50:08,600 [DEBUG]   Common Council Study Session (2026-10-26): already processed
+2026-12-06 20:50:11,268 [DEBUG]   Common Council Study Session (2026-10-26): already processed
+2026-12-06 20:50:13,947 [DEBUG]   2026-06-01 Common Council Regular Meeting (2026-06-01): already processed
+2026-12-06 20:50:16,969 [DEBUG]   2026-06-01 Common Council Study Session (2026-06-01): already processed
+2026-12-06 20:50:19,598 [DEBUG]   2026-05-27 Common Council Study Session (2026-06-01): already processed
+2026-12-06 20:50:22,563 [DEBUG]   2026-05-27 Common Council Special Meeting (2026-05-27): already processed
+2026-12-06 20:50:25,311 [DEBUG]   2026-05-18 Common Council Regular Meeting (2026-05-18): already processed
+2026-12-06 20:50:28,003 [DEBUG]   2026-05-18 Common Council Study Session (2026-05-18): already processed
+2026-12-06 20:50:30,805 [DEBUG]   2026-05-13 Common Council Study Session (2026-05-18): already processed
+2026-12-06 20:50:33,634 [DEBUG]   2026-05-08 Common Council SPECIAL MEETING (2026-05-08): already processed
+2026-12-06 20:50:36,286 [DEBUG]   2026-05-04 Common Council Regular Meeting (2026-05-04): already processed
+2026-12-06 20:50:39,151 [DEBUG]   2026-05-04 Common Council Study Session (2026-05-04): already processed
+2026-12-06 20:50:41,977 [DEBUG]   2026-04-29 Common Council Study Session (2026-05-04): already processed
+2026-12-06 20:50:45,674 [DEBUG]   2026-04-20 Common Council Regular Meeting (2026-04-20): already processed
+2026-12-06 20:50:48,764 [DEBUG]   2026-04-20 Common Council Study Session (2026-04-20): already processed
+2026-12-06 20:50:48,764 [INFO] 
+==================================================
+2026-12-06 20:50:48,764 [INFO] AGENDA SCANNER SUMMARY 
+2026-12-06 20:50:48,764 [INFO]   Meeting pages checked: 16
+2026-12-06 20:50:48,765 [INFO]   New agendas parsed: 0
+2026-12-06 20:50:48,765 [INFO]   Skipped (already processed or no PDF): 16
