@@ -1,0 +1,47 @@
+{
+  "record_id": "CTX-NEWS-2026-00343",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/crime/2026/12/former-syracuse-university-student-charged-in-murder-of-uber-driver-in-minnesota.html",
+  "publication_date": "2026-12-06",
+  "capture_date": "2026-12-06T20:05:02Z",
+  "title": "Former Syracuse University student charged in murder of Uber driver in Minnesota",
+  "summary": "A 2023 Syracuse University graduate has been charged with second-degree murder in Minnesota for allegedly attacking an Uber driver who subsequently died from injuries. While the incident occurred out of state, it involves a local university alumnus and may have minor relevance to public safety awareness or community safety discussions.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "crime-data",
+    "state-agency"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Syracuse University",
+      "type": "organization",
+      "canonical_id": "ORG-SU"
+    },
+    {
+      "name": "Hopkins Police Department (Minnesota)",
+      "type": "organization",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article concerns out-of-state incident with minimal direct relevance to City of Syracuse operations or policy",
+    "Connection to Syracuse limited to university affiliation of accused; no municipal government involvement detected",
+    "No local CIO/digital government impact identified",
+    "Consider low priority for municipal context engine unless part of broader public safety trend analysis",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
