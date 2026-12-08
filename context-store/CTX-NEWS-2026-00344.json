@@ -1,0 +1,63 @@
+{
+  "record_id": "CTX-NEWS-2026-00344",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/syracuse-university/2026/12/syracuse-university-student-awarded-advance-enable-scholarship-for-disability-advocacy.html",
+  "publication_date": "2026-12-07",
+  "capture_date": "2026-12-08T01:35:34Z",
+  "title": "Syracuse University student awarded Advance Enable Scholarship for Disability Advocacy",
+  "summary": "Syracuse University student OlaRose Ndubuisi received the inaugural Advance Enable Scholarship for Disability Advocacy, a $1,000 award from Advance Local's disability-focused employee resource group. The scholarship recognizes commitment to disability advocacy within the S.I. Newhouse School of Public Communications. This demonstrates corporate investment in disability inclusion and community advocacy capacity.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "accessibility",
+    "equity",
+    "announcement",
+    "business-community",
+    "workforce-development"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Syracuse University",
+      "type": "organization",
+      "canonical_id": "ORG-SYRACUSE-UNIV"
+    },
+    {
+      "name": "Advance Local",
+      "type": "organization",
+      "canonical_id": "ORG-ADVANCE-LOCAL"
+    },
+    {
+      "name": "OlaRose Ndubuski",
+      "type": "person",
+      "canonical_id": null
+    },
+    {
+      "name": "S.I. Newhouse School of Public Communications",
+      "type": "organization",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Corporate commitment to disability inclusion and advocacy demonstrates alignment with equity and accessibility priorities relevant to municipal innovation strategy.",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on higher education/private sector initiative with limited direct municipal application; relevance to CIO is primarily as indicator of regional disability advocacy ecosystem and potential talent pipeline or partnership opportunity",
+    "Dollar amount verified as $1,000",
+    "No municipal department involvement detected",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

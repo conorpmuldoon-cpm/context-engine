@@ -1,0 +1,75 @@
+2026-12-08 01:35:28,594 [INFO] ============================================================
+2026-12-08 01:35:28,594 [INFO] News Scanner starting
+2026-12-08 01:35:28,595 [INFO] Fetching: Syracuse.com Politics
+2026-12-08 01:35:28,798 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-08 01:35:28,798 [INFO] Fetching: Syracuse.com Government
+2026-12-08 01:35:29,283 [INFO]   0 new articles from Syracuse.com Government
+2026-12-08 01:35:29,283 [INFO] Fetching: Syracuse.com Local
+2026-12-08 01:35:29,464 [INFO]   0 new articles from Syracuse.com Local
+2026-12-08 01:35:29,464 [INFO] Fetching: Syracuse.com Main
+2026-12-08 01:35:29,822 [INFO]   0 new articles from Syracuse.com Main
+2026-12-08 01:35:29,822 [INFO] Total unique articles across all feeds: 50
+2026-12-08 01:35:29,822 [INFO] New articles (not previously processed): 50
+2026-12-08 01:35:29,900 [DEBUG]   Filtered (not relevant): Kalshi referral code “SYRACUSE” $55 bonus upgraded for Monday Night Football in 
+2026-12-08 01:35:29,900 [DEBUG]   Filtered (not relevant): What national pundits are saying about DeBoer's decision
+2026-12-08 01:35:29,900 [DEBUG]   Filtered (not relevant): Cayuga County real estate: 10 most expensive homes sold November 2026
+2026-12-08 01:35:29,901 [DEBUG]   Filtered (not relevant): Former catcher who played 12 MLB seasons dies at 89
+2026-12-08 01:35:29,901 [DEBUG]   Filtered (not relevant): WWE legend’s grandson, 3, died by gunshot
+2026-12-08 01:35:29,901 [DEBUG]   Filtered (not relevant): New Polymarket promo code “CUSE” updates $25 referral promo in time for Monday N
+2026-12-08 01:35:29,902 [DEBUG]   Filtered (not relevant): Beach Boys’ icon cause of death revealed
+2026-12-08 01:35:29,902 [DEBUG]   Filtered (not relevant): ‘The Voice’ Live Top 6: How to watch the season 30 semifinals for free
+2026-12-08 01:35:29,902 [DEBUG]   Filtered (not relevant): Hunter’s sweet collaboration with LoveShackFancy brings ‘80s nostalgia with Moon
+2026-12-08 01:35:29,903 [DEBUG]   Filtered (not relevant): Kate Spade Outlet has shoulder bags for as low as $79 this week
+2026-12-08 01:35:29,903 [DEBUG]   Filtered (not relevant): Target’s second Harry Potter drop has Hogwarts sweatsuits and blind boxes for $3
+2026-12-08 01:35:29,903 [DEBUG]   Filtered (not relevant): This Chewy cat backpack is a lifesaver for vet visits, travel and walks, and now
+2026-12-08 01:35:29,903 [DEBUG]   Filtered (not relevant): Lowe’s has the cheapest deal on DEWALT’s cordless drill kit — makes a great Chri
+2026-12-08 01:35:29,904 [DEBUG]   Filtered (not relevant): Where to watch 'Bob’s Burgers': "On the Fort Day of Christmas" online
+2026-12-08 01:35:29,904 [INFO]   Relevant: Syracuse University student awarded Advance Enable Scholarship for Disability Ad
+2026-12-08 01:35:29,904 [DEBUG]     → Entities: Syracuse University
+2026-12-08 01:35:34,433 [INFO]     Saved: CTX-NEWS-2026-00344 → CTX-NEWS-2026-00344.json
+2026-12-08 01:35:34,433 [DEBUG]   Filtered (not relevant): Nectar just extended its biggest sale of the year — mattresses are up to 50% off
+2026-12-08 01:35:34,433 [DEBUG]   Filtered (not relevant): LEGO celebrates iconic Disney movie with Lady & the Tramp set — guaranteed to se
+2026-12-08 01:35:34,434 [DEBUG]   Filtered (not relevant): Oscar winner abruptly exits Paramount+ series over creative differences
+2026-12-08 01:35:34,434 [DEBUG]   Filtered (not relevant): Fox caught Eli Manning sipping a beer as Tom Brady joked about his Super Bowl lo
+2026-12-08 01:35:34,434 [DEBUG]   Filtered (not relevant): Rare coin fetches $157,500 at auction
+2026-12-08 01:35:34,435 [DEBUG]   Filtered (not relevant): Actress shares ‘brutal’ update after son’s death at 27: ‘Can’t imagine feeling j
+2026-12-08 01:35:34,435 [DEBUG]   Filtered (not relevant): Cowboys vs. Seahawks FREE Live Stream (12/7) | Time, TV Channel for Monday Night
+2026-12-08 01:35:34,435 [DEBUG]   Filtered (not relevant): How to watch the New Jersey Devils vs. New York Rangers for free tonight
+2026-12-08 01:35:34,436 [DEBUG]   Filtered (not relevant): The days after Christmas are the worst for flight delays. Here’s when to fly ins
+2026-12-08 01:35:34,436 [DEBUG]   Filtered (not relevant): America needs to adopt national medicine, like the rest of the world (Your Lette
+2026-12-08 01:35:34,436 [DEBUG]   Filtered (not relevant): Man threatening to shoot up Oneida Nation casino now believed to be a ‘swatting 
+2026-12-08 01:35:34,436 [DEBUG]   Filtered (not relevant): UGG’s always-selling-out Zora ballet flat now has a wild new look
+2026-12-08 01:35:34,437 [DEBUG]   Filtered (not relevant): Son, mother found dead after attack by their own dogs: ‘It’s a very sad situatio
+2026-12-08 01:35:34,437 [DEBUG]   Filtered (not relevant): American Airlines is adding more than 6,750 daily departures this spring break —
+2026-12-08 01:35:34,437 [DEBUG]   Filtered (not relevant): Walmart’s popular cordless stick vacuum is on sale for as low as $53
+2026-12-08 01:35:34,438 [DEBUG]   Filtered (not relevant): 20 states still have minimum wage of $7.25: Here’s the list
+2026-12-08 01:35:34,438 [DEBUG]   Filtered (not relevant): Estimates of AR-15s in America vary by millions. Here’s why the Supreme Court ca
+2026-12-08 01:35:34,438 [DEBUG]   Filtered (not relevant): Rep. Mannion made the right call to support permitting bill (Your Letters)
+2026-12-08 01:35:34,438 [DEBUG]   Filtered (not relevant): Syracuse tight end plans to transfer after 3 seasons on special teams
+2026-12-08 01:35:34,439 [DEBUG]   Filtered (not relevant): Illinois school official accused of stealing $1M, spending money on home repairs
+2026-12-08 01:35:34,439 [DEBUG]   Filtered (not relevant): Miss Manners: Is it ever too late to reach out to the family of an old friend?
+2026-12-08 01:35:34,439 [DEBUG]   Filtered (not relevant): Dear Abby: My daughter-in-law has shut me out. Is there a way to mend this?
+2026-12-08 01:35:34,440 [DEBUG]   Filtered (not relevant): Asking Eric: All my husband's kids live about 30 minutes away, but can't be both
+2026-12-08 01:35:34,440 [DEBUG]   Filtered (not relevant): Former NBA player reveals stunning amount of money he bet on sports
+2026-12-08 01:35:34,440 [DEBUG]   Filtered (not relevant): HOKA brings back one of its most beloved running shoes and slashes them to under
+2026-12-08 01:35:34,441 [DEBUG]   Filtered (not relevant): Amazon’s 55-inch INSIGNIA Fire TV is on sale for $200, just in time for Twixmas 
+2026-12-08 01:35:34,441 [DEBUG]   Filtered (not relevant): ‘I’m looking him in the eyeball’: Tourist survives crocodile attack at popular r
+2026-12-08 01:35:34,441 [DEBUG]   Filtered (not relevant): Kate Spade Outlet’s new $329 Gwen Shoulder Bag is only $85 on sale this week wit
+2026-12-08 01:35:34,441 [DEBUG]   Filtered (not relevant): Why zombie outbreak survival stories are taking over TikTok and social media
+2026-12-08 01:35:34,442 [DEBUG]   Filtered (not relevant): Hip-hop pioneer’s accuser awarded $10M in childhood sexual abuse lawsuit
+2026-12-08 01:35:34,442 [DEBUG]   Filtered (not relevant): Gracie Abrams' 'Look at My Life Tour' is sold out, but you can still get tickets
+2026-12-08 01:35:34,442 [DEBUG]   Filtered (not relevant): High school ref dead in West Virginia after collapsing
+2026-12-08 01:35:34,442 [DEBUG]   Filtered (not relevant): These 5 Disney World restaurants received perfect inspection scores
+2026-12-08 01:35:34,443 [DEBUG]   Filtered (not relevant): Metal screws found in candy handed out at a North Carolina Christmas parade
+2026-12-08 01:35:34,443 [DEBUG]   Filtered (not relevant): A fourth Syracuse WR will enter name in transfer portal: ‘Best decision for me’
+2026-12-08 01:35:34,444 [INFO] News Scanner Run — 2026-12-08 01:35
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • Syracuse University student awarded Advance Enable Scholarship for Disability Ad
+
