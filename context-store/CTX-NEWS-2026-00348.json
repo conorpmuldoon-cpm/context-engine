@@ -1,0 +1,62 @@
+{
+  "record_id": "CTX-NEWS-2026-00348",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/crime/2026/12/pedestrian-killed-crossing-utica-street-was-village-deputy-mayor-newspaper-ad-director.html",
+  "publication_date": "2026-12-09",
+  "capture_date": "2026-12-10T02:39:29Z",
+  "title": "Pedestrian killed crossing Utica street was village deputy mayor, newspaper ad director",
+  "summary": "A 59-year-old man, Arthur Scott Rosenburgh of Holland Patent, was struck and killed by a vehicle while crossing Utica Street in Utica on Tuesday evening. Rosenburgh held positions as village deputy mayor and newspaper advertising director. The incident represents a traffic fatality that may warrant review under vision-zero and public safety frameworks.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "crime-data",
+    "police",
+    "public-safety-commission",
+    "emergency-services",
+    "vision-zero",
+    "investigation"
+  ],
+  "department_refs": [
+    "Utica Police Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "Arthur Scott Rosenburgh",
+      "type": "person",
+      "canonical_id": "PERSON-ARTHUR-ROSENBURGH"
+    },
+    {
+      "name": "Lt. Michael Curley",
+      "type": "person",
+      "canonical_id": "PERSON-MICHAEL-CURLEY"
+    },
+    {
+      "name": "Utica Police Department",
+      "type": "organization",
+      "canonical_id": "ORG-UPD"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Pedestrian fatality involving community leader (deputy mayor) may trigger public safety review and potential vision-zero policy discussions",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on Utica, NY (outside Syracuse city limits); relevance to Syracuse CIO limited unless part of regional coordination initiative",
+    "No budget, infrastructure, or IT policy implications directly stated",
+    "Incident location and circumstances may inform broader regional traffic safety data analysis",
+    "No mechanical extraction of departments or entities was needed; primary source is Utica PD",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

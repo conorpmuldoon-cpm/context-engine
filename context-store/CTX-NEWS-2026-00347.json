@@ -1,0 +1,56 @@
+{
+  "record_id": "CTX-NEWS-2026-00347",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/us-news/2026/12/new-opm-rule-speeds-up-firing-of-federal-workers-for-poor-performance-starting-in-january.html",
+  "publication_date": "2026-12-09",
+  "capture_date": "2026-12-10T02:39:24Z",
+  "title": "New OPM rule speeds up firing of federal workers for poor performance starting in January",
+  "summary": "The Office of Personnel Management (OPM) has finalized a rule effective January 2027 that streamlines the federal employee termination process for performance-related issues. This policy change may impact Syracuse's interactions with federal workforce programs and could influence local civil service practices. The CIO should monitor potential ripple effects on federal-local workforce coordination and any consequent policy discussions at the city level.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "federal-programs",
+    "labor-relations",
+    "policy-change",
+    "civil-service",
+    "state-agency",
+    "legislation",
+    "workforce-development"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Office of Personnel Management",
+      "type": "organization",
+      "canonical_id": "ORG-OPM"
+    },
+    {
+      "name": "Kayode Crown",
+      "type": "person",
+      "canonical_id": "PERSON-KAYODE-CROWN"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "procedural",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Federal regulatory change affecting civil service workforce management; potential local governance implications regarding employee performance standards and due process protections",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on federal policy with potential indirect relevance to Syracuse municipal operations",
+    "No direct Syracuse city department impact identified, but civil-service and labor-relations implications warrant monitoring",
+    "Mechanical extraction of 'Department of Human Resources' and 'Syracuse Fire Department' appear to be false positives — not substantiated in article content",
+    "Article date (2026-12-09) is future-dated; verify data currency",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

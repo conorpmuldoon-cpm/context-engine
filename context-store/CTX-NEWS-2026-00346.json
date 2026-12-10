@@ -1,0 +1,45 @@
+{
+  "record_id": "CTX-NEWS-2026-00346",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/entertainment/2026/12/gta-vi-lucia-actress-featured-in-rappers-new-music-video.html",
+  "publication_date": "2026-12-10",
+  "capture_date": "2026-12-10T02:39:20Z",
+  "title": "‘GTA VI’ Lucia actress featured in rapper’s new music video",
+  "summary": "Entertainment news article about a Grand Theft Auto VI actress appearing in a music video. No relevance to City of Syracuse municipal operations, budget, infrastructure, or policy.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "trending"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Travis Scott",
+      "type": "person",
+      "canonical_id": null
+    },
+    {
+      "name": "Lucia Caminos",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article has no municipal governance relevance. Original mechanical extraction of 'Camino' entity appears to be false positive from character name.",
+    "Tagged as 'trending' only to flag entertainment content that may not warrant CIO attention.",
+    "Recommend exclusion from future municipal intelligence digest.",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
