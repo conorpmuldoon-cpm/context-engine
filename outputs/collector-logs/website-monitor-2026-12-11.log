@@ -1,0 +1,19 @@
+2026-12-11 05:50:03,374 [INFO] ============================================================
+2026-12-11 05:50:03,374 [INFO] Website Monitor starting
+2026-12-11 05:50:04,036 [INFO] Scanning: News (https://www.syr.gov/News)
+2026-12-11 05:50:04,036 [INFO]   Navigating to https://www.syr.gov/News
+2026-12-11 05:50:08,370 [INFO]   Found 10 article links in News
+2026-12-11 05:50:13,370 [INFO] Scanning: Announcements (https://www.syr.gov/Announcements)
+2026-12-11 05:50:13,370 [INFO]   Navigating to https://www.syr.gov/Announcements
+2026-12-11 05:50:16,597 [INFO]   Found 0 article links in Announcements
+2026-12-11 05:50:21,597 [INFO] Scanning: Public Notices (https://www.syr.gov/Public-Notices)
+2026-12-11 05:50:21,597 [INFO]   Navigating to https://www.syr.gov/Public-Notices
+2026-12-11 05:50:24,918 [INFO]   Found 0 article links in Public Notices
+2026-12-11 05:50:29,966 [INFO] Website Monitor Run — 2026-12-11 05:50
+==================================================
+Sections scanned: 3
+New pages found: 0
+Saved as records: 0
+Already processed: 10
+Errors: 0
+
