@@ -1,0 +1,76 @@
+2026-12-13 04:05:01,621 [INFO] ============================================================
+2026-12-13 04:05:01,621 [INFO] News Scanner starting
+2026-12-13 04:05:01,622 [INFO] Fetching: Syracuse.com Politics
+2026-12-13 04:05:01,961 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-13 04:05:01,961 [INFO] Fetching: Syracuse.com Government
+2026-12-13 04:05:02,340 [INFO]   0 new articles from Syracuse.com Government
+2026-12-13 04:05:02,340 [INFO] Fetching: Syracuse.com Local
+2026-12-13 04:05:02,657 [INFO]   0 new articles from Syracuse.com Local
+2026-12-13 04:05:02,657 [INFO] Fetching: Syracuse.com Main
+2026-12-13 04:05:02,866 [INFO]   0 new articles from Syracuse.com Main
+2026-12-13 04:05:02,866 [INFO] Total unique articles across all feeds: 50
+2026-12-13 04:05:02,866 [INFO] New articles (not previously processed): 50
+2026-12-13 04:05:02,902 [DEBUG]   Filtered (not relevant): Syracuse Crunch beat Belleville Senators 3-2 in Ontario
+2026-12-13 04:05:02,902 [DEBUG]   Filtered (not relevant): New $25 Polymarket promo code “CUSE” launched for NFL Week 14 Sunday
+2026-12-13 04:05:02,902 [DEBUG]   Filtered (not relevant): Syracuse finding the range from 3-point line: ‘The lid’s come off’
+2026-12-13 04:05:02,903 [DEBUG]   Filtered (not relevant): ‘He could have had a monster game’: Watch Gerry McNamara press conference after 
+2026-12-13 04:05:02,903 [DEBUG]   Filtered (not relevant): Section III high school sports scoreboard and stats leaders for Dec. 12
+2026-12-13 04:05:02,903 [DEBUG]   Filtered (not relevant): Luke Wilson provides health update after Mercyhurst game: ‘I was just being a ba
+2026-12-13 04:05:02,903 [DEBUG]   Filtered (not relevant): Auburn boys basketball continues fast start with Winter Slam Fest championship v
+2026-12-13 04:05:02,903 [INFO]   Relevant: What was attendance for Syracuse basketball vs. Mercyhurst?
+2026-12-13 04:05:02,903 [DEBUG]     → Entities: Syracuse University
+2026-12-13 04:05:05,917 [ERROR]     Schema error: Schema validation: [] should be non-empty
+2026-12-13 04:05:05,929 [INFO]     Saved: CTX-NEWS-2026-00349 → CTX-NEWS-2026-00349.json
+2026-12-13 04:05:05,929 [DEBUG]   Filtered (not relevant): Syracuse basketball box score vs. Mercyhurst
+2026-12-13 04:05:05,930 [DEBUG]   Filtered (not relevant): Syracuse puts on offensive display in blowout win over Mercyhurst
+2026-12-13 04:05:05,930 [DEBUG]   Filtered (not relevant): Grade Syracuse basketball performance vs. Mercyhurst, vote on player of game
+2026-12-13 04:05:05,930 [DEBUG]   Filtered (not relevant): Watch Whitcaps vs. St Louis in the MLS Western Conference Final for free tonight
+2026-12-13 04:05:05,931 [DEBUG]   Filtered (not relevant): Dwyane Wade reacts to son’s attempted murder charge
+2026-12-13 04:05:05,931 [DEBUG]   Filtered (not relevant): Baldwinsville, Liverpool indoor track squads sweep titles in Day 2 of Jack Morse
+2026-12-13 04:05:05,931 [DEBUG]   Filtered (not relevant): Comedian returns to US after leaving because of Trump
+2026-12-13 04:05:05,931 [DEBUG]   Filtered (not relevant): Iconic singer taken to hospital by ambulance
+2026-12-13 04:05:05,931 [DEBUG]   Filtered (not relevant): Kalshi referral code “SYRACUSE” $55 bonus upgraded for college football Saturday
+2026-12-13 04:05:05,932 [DEBUG]   Filtered (not relevant): Where to watch Knicks vs. Heat basketball FREE live stream
+2026-12-13 04:05:05,932 [DEBUG]   Filtered (not relevant): New Polymarket promo code “CUSE” upgrades $25 referral promo for Army-Navy
+2026-12-13 04:05:05,932 [DEBUG]   Filtered (not relevant): Exclusive BetMGM Bonus Code CUSE: Get $150 sports betting deal for Army-Navy!
+2026-12-13 04:05:05,933 [DEBUG]   Filtered (not relevant): Two Syracuse freshmen deliver season-highs as Orange handles Mercyhurst (recap, 
+2026-12-13 04:05:05,933 [DEBUG]   Filtered (not relevant): A downtown Syracuse cafe with a special mission is closing soon
+2026-12-13 04:05:05,933 [DEBUG]   Filtered (not relevant): UFC 335: How to watch Oliveira vs. Lopes for free tonight
+2026-12-13 04:05:05,933 [DEBUG]   Filtered (not relevant): A basketball brunch: Syracuse’s home game vs. Louisville gets new start time
+2026-12-13 04:05:05,933 [DEBUG]   Filtered (not relevant): Miss Manners: Navigating holiday cards after a friend's unexpected passing
+2026-12-13 04:05:05,934 [DEBUG]   Filtered (not relevant): Asking Eric: Bestie betrayal - She hung up when I wouldn't cover all her dog's m
+2026-12-13 04:05:05,934 [DEBUG]   Filtered (not relevant): Baldwinsville school food service worker arrested on sex charges, superintendent
+2026-12-13 04:05:05,935 [DEBUG]   Filtered (not relevant): How to watch New England Revolutions vs. Charlotte FC streaming live for free
+2026-12-13 04:05:05,935 [DEBUG]   Filtered (not relevant): Syracuse football reaches deal with another of its starting lineman
+2026-12-13 04:05:05,935 [DEBUG]   Filtered (not relevant): Dear Abby Greatest Hits: She wants marriage. But there's no ring in sight while 
+2026-12-13 04:05:05,935 [DEBUG]   Filtered (not relevant): The Eagles just cut ties with a former Bills defender. Could Buffalo bring him b
+2026-12-13 04:05:05,935 [DEBUG]   Filtered (not relevant): Bills QB Josh Allen doesn't blame Joe Brady for slump
+2026-12-13 04:05:05,936 [DEBUG]   Filtered (not relevant): Kalshi promo code “SYRACUSE” updates new $55 bonus for college football Saturday
+2026-12-13 04:05:05,936 [DEBUG]   Filtered (not relevant): ‘Absolutely disgusted’ country star posts vulnerable message
+2026-12-13 04:05:05,936 [DEBUG]   Filtered (not relevant): How to get a discount on LEGO sets that never go on sale
+2026-12-13 04:05:05,936 [DEBUG]   Filtered (not relevant): Die Hard star, ‘most killed man in Hollywood,’ dead at 74
+2026-12-13 04:05:05,937 [DEBUG]   Filtered (not relevant): Where to watch St. John’s vs. Alabama basketball for free today
+2026-12-13 04:05:05,937 [DEBUG]   Filtered (not relevant): Where to watch Syracuse men’s basketball vs. Mercyhurst for free today
+2026-12-13 04:05:05,937 [DEBUG]   Filtered (not relevant): How to watch Army vs. Navy football for free today
+2026-12-13 04:05:05,937 [DEBUG]   Filtered (not relevant): Troops getting 2.3% average housing allowance hike for 2027
+2026-12-13 04:05:05,937 [DEBUG]   Filtered (not relevant): Didn’t get Creed ‘ONE Tour’ tickets? Here’s where you can still buy them
+2026-12-13 04:05:05,938 [DEBUG]   Filtered (not relevant): Netflix scraps plans for season 2 of star-studded drama series
+2026-12-13 04:05:05,938 [DEBUG]   Filtered (not relevant): FBI to contact parents of Ithaca students identified on teacher’s videos from hi
+2026-12-13 04:05:05,938 [DEBUG]   Filtered (not relevant): Huge Social Security overhaul underway for millions of Americans: What you need 
+2026-12-13 04:05:05,938 [DEBUG]   Filtered (not relevant): Dear Annie: My wife can't say no to her family and it's costing us our privacy a
+2026-12-13 04:05:05,939 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media skiing wrap-up: Season outlooks, photos and 
+2026-12-13 04:05:05,939 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day boys swim wrap-up: Season outlooks, phot
+2026-12-13 04:05:05,939 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 winter media day girls, boys bowlers poll: Best Celebrati
+2026-12-13 04:05:05,939 [DEBUG]   Filtered (not relevant): CWD spreads beyond Western NY containment zone for first time
+2026-12-13 04:05:05,940 [DEBUG]   Filtered (not relevant): Knicks vs. Heat prediction, odds: Defending champs are short underdogs in Miami 
+2026-12-13 04:05:05,941 [INFO] News Scanner Run — 2026-12-13 04:05
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • What was attendance for Syracuse basketball vs. Mercyhurst?
+
