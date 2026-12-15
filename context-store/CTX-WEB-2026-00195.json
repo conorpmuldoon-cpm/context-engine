@@ -1,0 +1,70 @@
+{
+  "record_id": "CTX-WEB-2026-00195",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/City-News/City-News-2026/2026-10-28-Mayors-Office-News-1215PM",
+  "publication_date": "2026-10-28",
+  "capture_date": "2026-12-15T10:04:00Z",
+  "title": "City Places Into Operational Status Ten School Zone Speed Cameras",
+  "summary": "City of Syracuse operationalized ten school zone speed cameras on November 1, 2026, following the successful first year of the School Zone Traffic Enforcement (SZTE) program. The initiative demonstrated 65% reduction in daily speeding violations and 70% reduction in extreme speeding incidents. Drivers receive $50 fines per violation after a 30-day warning period, with citations mailed to registered vehicle owners.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "initiative-launch",
+    "vision-zero",
+    "infrastructure",
+    "public-safety-commission",
+    "policy-change",
+    "transportation",
+    "code-enforcement",
+    "data-governance"
+  ],
+  "department_refs": [
+    "Office of Communications",
+    "Mayor's Office"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "City of Syracuse",
+      "type": "organization",
+      "canonical_id": "ORG-CITY-SYRACUSE"
+    },
+    {
+      "name": "School Zone Traffic Enforcement Program",
+      "type": "system",
+      "canonical_id": "SYS-SZTE"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Mayor Owens champions school safety and traffic calming as core municipal priority; data-driven messaging (65-70% reduction metrics) positions administration as effective steward of public safety infrastructure.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [
+    "DEDUP-CTX-WEB-2026-00181"
+  ],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Ten school locations identified with street addresses; GIS mapping opportunity for enforcement area boundaries",
+    "No IT infrastructure or software system vendor mentioned; camera system procurement details absent from public release",
+    "Financial impact analysis incomplete—revenue projections and administrative costs not disclosed",
+    "30-day warning period (Nov 1–30, 2026) represents key policy implementation milestone",
+    "Baseline metrics (Nov 2025–Jun 2026) provide strong evaluation framework for program efficacy",
+    "Enriched by Claude (claude-haiku-4-5-20251001)",
+    "Potential duplicate of CTX-WEB-2026-00181 — linked for review"
+  ],
+  "last_relevance_update": null
+}

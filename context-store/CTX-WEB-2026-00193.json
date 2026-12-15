@@ -1,0 +1,75 @@
+{
+  "record_id": "CTX-WEB-2026-00193",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/City-News/City-News-2026/2026-12-01-Mayors-Office-News-137-PM",
+  "publication_date": "2026-12-01",
+  "capture_date": "2026-12-15T10:03:34Z",
+  "title": "City of Syracuse to Host the Comprehensive Plan Open House Dec 8.",
+  "summary": "The City of Syracuse is hosting a public open house on December 8, 2026, to gather community feedback on the Comprehensive Plan 2050 and Downtown Vision & Strategic Action Plan. Mayor Sharon Owens emphasizes civic engagement in shaping Syracuse's future, with draft plans expected spring 2027 and final version summer 2027. The initiative is funded by New York State Department of State.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "initiative-launch",
+    "land-use",
+    "economic-development",
+    "business-community",
+    "residents",
+    "mayor",
+    "transparency",
+    "intergovernmental",
+    "state-agency"
+  ],
+  "department_refs": [
+    "Department of Permits and Development"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "Downtown Committee of Syracuse",
+      "type": "organization",
+      "canonical_id": "ORG-DCS"
+    },
+    {
+      "name": "Merike Treier",
+      "type": "person",
+      "canonical_id": "PERSON-MERIKE-TREIER"
+    },
+    {
+      "name": "New York State Department of State",
+      "type": "organization",
+      "canonical_id": "ORG-NYSDS"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Mayor frames comprehensive planning as a core civic engagement priority, emphasizing inclusive community input for long-term city development. State funding signals alignment with state planning mandates.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [
+    "DEDUP-CTX-WEB-2026-00191"
+  ],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Author listed as 'Unknown' in source metadata; actual author likely Office of Communications",
+    "Department assignment to 'Permits and Development' inferred from planning function; may also involve Chief Innovation Officer or separate planning department",
+    "Event date (Dec 8, 2026) is future-dated relative to publication date (Dec 1, 2026)",
+    "No budget figures provided; project funded by NY State Environmental Protection Fund Title 11",
+    "Downtown Committee of Syracuse appears as co-lead partner, suggesting cross-sector collaboration model",
+    "Enriched by Claude (claude-haiku-4-5-20251001)",
+    "Potential duplicate of CTX-WEB-2026-00191 — linked for review"
+  ],
+  "last_relevance_update": null
+}

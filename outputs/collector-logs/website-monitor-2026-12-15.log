@@ -1,0 +1,33 @@
+2026-12-15 10:03:10,653 [INFO] ============================================================
+2026-12-15 10:03:10,653 [INFO] Website Monitor starting
+2026-12-15 10:03:11,625 [INFO] Scanning: News (https://www.syr.gov/News)
+2026-12-15 10:03:11,625 [INFO]   Navigating to https://www.syr.gov/News
+2026-12-15 10:03:16,414 [INFO]   Found 10 article links in News
+2026-12-15 10:03:21,415 [DEBUG]   Fetching: https://www.syr.gov/News/City-News/City-News-2026/2026-12-01-Mayors-Office-News-137-PM
+2026-12-15 10:03:34,714 [INFO]     Dedup match: CTX-WEB-2026-00191 — linking via cluster
+2026-12-15 10:03:34,715 [INFO]     Saved: CTX-WEB-2026-00193 → CTX-WEB-2026-00193.json
+2026-12-15 10:03:34,715 [DEBUG]   Fetching: https://www.syr.gov/News/City-News/City-News-2026/2026-11-10-Mayors-Office-News-148-PM
+2026-12-15 10:03:47,766 [INFO]     Dedup match: CTX-WEB-2026-00188 — linking via cluster
+2026-12-15 10:03:47,766 [INFO]     Saved: CTX-WEB-2026-00194 → CTX-WEB-2026-00194.json
+2026-12-15 10:03:47,766 [DEBUG]   Fetching: https://www.syr.gov/News/City-News/City-News-2026/2026-10-28-Mayors-Office-News-1215PM
+2026-12-15 10:04:00,349 [INFO]     Dedup match: CTX-WEB-2026-00181 — linking via cluster
+2026-12-15 10:04:00,349 [INFO]     Saved: CTX-WEB-2026-00195 → CTX-WEB-2026-00195.json
+2026-12-15 10:04:00,349 [INFO] Scanning: Announcements (https://www.syr.gov/Announcements)
+2026-12-15 10:04:00,349 [INFO]   Navigating to https://www.syr.gov/Announcements
+2026-12-15 10:04:03,447 [INFO]   Found 0 article links in Announcements
+2026-12-15 10:04:08,448 [INFO] Scanning: Public Notices (https://www.syr.gov/Public-Notices)
+2026-12-15 10:04:08,448 [INFO]   Navigating to https://www.syr.gov/Public-Notices
+2026-12-15 10:04:11,717 [INFO]   Found 0 article links in Public Notices
+2026-12-15 10:04:16,744 [INFO] Website Monitor Run — 2026-12-15 10:04
+==================================================
+Sections scanned: 3
+New pages found: 3
+Saved as records: 3
+Already processed: 7
+Errors: 0
+
+New records:
+  • City of Syracuse to Host the Comprehensive Plan Open House Dec 8.
+  • Mayor Owens Appoints Jill Ferguson to Director of Neighborhood Grants
+  • City Places Into Operational Status Ten School Zone Speed Cameras
+
