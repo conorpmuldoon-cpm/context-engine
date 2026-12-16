@@ -1,0 +1,24 @@
+2026-12-16 05:55:28,699 [INFO] ============================================================
+2026-12-16 05:55:28,699 [INFO] Website Monitor starting
+2026-12-16 05:55:29,425 [INFO] Scanning: News (https://www.syr.gov/News)
+2026-12-16 05:55:29,425 [INFO]   Navigating to https://www.syr.gov/News
+2026-12-16 05:55:36,601 [INFO]   Found 10 article links in News
+2026-12-16 05:55:41,602 [DEBUG]   Fetching: https://www.syr.gov/News/City-News/City-News-2026/2026-12-14-Mayor-Owens-Announces-Creation-of-Office-of-Constituent-Engagement
+2026-12-16 05:55:54,005 [INFO]     Saved: CTX-WEB-2026-00196 → CTX-WEB-2026-00196.json
+2026-12-16 05:55:54,005 [INFO] Scanning: Announcements (https://www.syr.gov/Announcements)
+2026-12-16 05:55:54,006 [INFO]   Navigating to https://www.syr.gov/Announcements
+2026-12-16 05:55:56,961 [INFO]   Found 0 article links in Announcements
+2026-12-16 05:56:01,962 [INFO] Scanning: Public Notices (https://www.syr.gov/Public-Notices)
+2026-12-16 05:56:01,962 [INFO]   Navigating to https://www.syr.gov/Public-Notices
+2026-12-16 05:56:05,087 [INFO]   Found 0 article links in Public Notices
+2026-12-16 05:56:10,125 [INFO] Website Monitor Run — 2026-12-16 05:56
+==================================================
+Sections scanned: 3
+New pages found: 1
+Saved as records: 1
+Already processed: 9
+Errors: 0
+
+New records:
+  • Mayor Owens Announces Creation of the Office of Constituent Engagement
+

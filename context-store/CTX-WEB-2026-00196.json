@@ -1,0 +1,72 @@
+{
+  "record_id": "CTX-WEB-2026-00196",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/City-News/City-News-2026/2026-12-14-Mayor-Owens-Announces-Creation-of-Office-of-Constituent-Engagement",
+  "publication_date": "2026-12-14",
+  "capture_date": "2026-12-16T05:55:53Z",
+  "title": "Mayor Owens Announces Creation of the Office of Constituent Engagement",
+  "summary": "Mayor Owens announced the creation of the Office of Constituent Engagement (OCE), a new centralized hub that consolidates Cityline (non-emergency service requests) and C.A.R.E. (social services and welfare assistance) into a single constituent-facing operation. The unified office aims to streamline resident access to city services and improve coordination across departments.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "initiative-launch",
+    "residents",
+    "constituent-complaints",
+    "service-requests",
+    "neighborhood-services",
+    "digital-services",
+    "policy-change"
+  ],
+  "department_refs": [
+    "Office of the Mayor",
+    "Office of Communications",
+    "Office of Constituent Engagement"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "Stephanie Pasquale",
+      "type": "person",
+      "canonical_id": "PERSON-STEPHANIE-PASQUALE"
+    },
+    {
+      "name": "Cityline",
+      "type": "system",
+      "canonical_id": "SYS-CITYLINE"
+    },
+    {
+      "name": "C.A.R.E.",
+      "type": "system",
+      "canonical_id": "SYS-CARE"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Mayor prioritizes resident service delivery and administrative efficiency through consolidation of constituent-facing programs; signals commitment to accessible city government and cross-departmental coordination.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "No budget figures or specific implementation timeline provided beyond 'effective immediately'",
+    "Chief Strategy Officer (not CIO) quoted as responsible party",
+    "Stephanie Pasquale title confirmed as CSO; verify if CIO office involved in OCE planning or operations",
+    "Contact number and website (syr.gov/OCE) provided for public access",
+    "No mention of technology platform or IT infrastructure modernization despite digital service consolidation implications",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
