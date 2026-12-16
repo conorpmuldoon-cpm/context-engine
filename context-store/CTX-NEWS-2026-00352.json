@@ -1,0 +1,64 @@
+{
+  "record_id": "CTX-NEWS-2026-00352",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/crime/2026/12/man-ticketed-after-hitting-16-year-old-girl-with-car-in-syracuse-police-say.html",
+  "publication_date": "2026-12-15",
+  "capture_date": "2026-12-16T05:43:37Z",
+  "title": "Man ticketed after hitting 16-year-old girl with car in Syracuse, police say",
+  "summary": "A 66-year-old driver from Oswego was ticketed after striking a 16-year-old pedestrian with his vehicle on Grant Boulevard near Court Street on December 7 at 6:50 a.m. The driver fled the scene following the incident. This case reflects ongoing pedestrian safety concerns in Syracuse and may inform Vision Zero initiative metrics.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "police",
+    "crime-data",
+    "emergency-services",
+    "public-safety-commission",
+    "vision-zero",
+    "transportation",
+    "residents"
+  ],
+  "department_refs": [
+    "Syracuse Police Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "Jose Rodriguez",
+      "type": "person",
+      "canonical_id": "PERSON-JOSE-RODRIGUEZ"
+    },
+    {
+      "name": "Tom Blake",
+      "type": "person",
+      "canonical_id": "PERSON-TOM-BLAKE"
+    },
+    {
+      "name": "Syracuse Police Department",
+      "type": "organization",
+      "canonical_id": "ORG-SPD"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Pedestrian safety incidents support case for Vision Zero infrastructure and enforcement priorities; hit-and-run behavior may indicate need for enhanced accountability measures.",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Victim age (minor) elevates public safety profile",
+    "Hit-and-run component suggests enforcement gaps",
+    "Location data (Grant Blvd & Court St) could integrate with GIS for traffic pattern analysis",
+    "Date is future-dated (2026); verify source validity",
+    "No injury severity details provided in article",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

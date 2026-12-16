@@ -1,0 +1,46 @@
+{
+  "record_id": "CTX-NEWS-2026-00350",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/sports/2026/12/le-moyne-college-to-add-womens-flag-football-as-a-varsity-sport.html",
+  "publication_date": "2026-12-15",
+  "capture_date": "2026-12-16T05:43:30Z",
+  "title": "Le Moyne College to add women’s flag football as a varsity sport",
+  "summary": "Le Moyne College, a private higher education institution in Syracuse, will launch a women's flag football varsity team in the 2027-28 academic year, expanding its athletic offerings to 23 varsity sports. While this is a positive development for the local education and sports ecosystem, it has limited direct relevance to municipal operations or the Chief Innovation Officer's city governance mandate.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Le Moyne College",
+      "type": "organization",
+      "canonical_id": "ORG-LEMOYNE"
+    },
+    {
+      "name": "Chris Carlson",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article concerns private higher education institution, not City of Syracuse municipal operations",
+    "No direct city budget, infrastructure, policy, or service implications identified",
+    "May be relevant for workforce-development or economic-development tracking if CIO monitors regional higher education trends",
+    "No department references applicable to municipal government",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

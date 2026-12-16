@@ -1,0 +1,46 @@
+{
+  "record_id": "CTX-NEWS-2026-00351",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/shopping/2026/12/this-78-walking-pad-deal-at-walmart-makes-move-more-the-easiest-new-years-resolution-to-keep.html",
+  "publication_date": "2026-12-15",
+  "capture_date": "2026-12-16T05:43:33Z",
+  "title": "This $78 walking pad deal at Walmart makes “move more” the easiest New Year’s resolution to keep",
+  "summary": "Shopping article promoting a discounted walking pad at Walmart as a fitness resolution tool. Not relevant to municipal operations, policy, or city innovation priorities.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "PROVISIONAL:consumer-retail"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Walmart",
+      "type": "organization",
+      "canonical_id": "ORG-WALMART"
+    },
+    {
+      "name": "Jessica Day",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is commercial shopping content from syracuse.com; not a municipal news item",
+    "No connection to City of Syracuse operations, policy, budget, or innovation initiatives",
+    "Recommend deprioritizing or filtering similar retail/consumer articles from CIO review workflow",
+    "Consider whether health/wellness initiatives (parks, recreation programs) are part of innovation strategy if fitness promotion becomes relevant",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

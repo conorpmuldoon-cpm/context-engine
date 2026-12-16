@@ -1,0 +1,82 @@
+2026-12-16 05:43:25,986 [INFO] ============================================================
+2026-12-16 05:43:25,986 [INFO] News Scanner starting
+2026-12-16 05:43:25,987 [INFO] Fetching: Syracuse.com Politics
+2026-12-16 05:43:26,390 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-16 05:43:26,390 [INFO] Fetching: Syracuse.com Government
+2026-12-16 05:43:26,602 [INFO]   0 new articles from Syracuse.com Government
+2026-12-16 05:43:26,602 [INFO] Fetching: Syracuse.com Local
+2026-12-16 05:43:26,799 [INFO]   0 new articles from Syracuse.com Local
+2026-12-16 05:43:26,799 [INFO] Fetching: Syracuse.com Main
+2026-12-16 05:43:26,965 [INFO]   0 new articles from Syracuse.com Main
+2026-12-16 05:43:26,965 [INFO] Total unique articles across all feeds: 50
+2026-12-16 05:43:26,965 [INFO] New articles (not previously processed): 50
+2026-12-16 05:43:26,999 [DEBUG]   Filtered (not relevant): Forget the North Pole workshop, Santa’s getting the best gifts from Amazon, Walm
+2026-12-16 05:43:27,000 [DEBUG]   Filtered (not relevant): Winter weather advisory affecting Rensselaer County Wednesday — gusts to hit 40 
+2026-12-16 05:43:27,000 [DEBUG]   Filtered (not relevant): Mega Millions numbers: Are you the lucky winner of Tuesday’s $60 million jackpot
+2026-12-16 05:43:27,001 [DEBUG]   Filtered (not relevant): Section III high school sports scoreboard and stats leaders for Dec. 15
+2026-12-16 05:43:27,001 [DEBUG]   Filtered (not relevant): Want Nike shoes without the full price tag? Kohl’s has deals starting at $27
+2026-12-16 05:43:27,001 [DEBUG]   Filtered (not relevant): Pamela Smart tells her story in new Netflix documentary: Watch for 20% off
+2026-12-16 05:43:27,001 [DEBUG]   Filtered (not relevant): New $25 Polymarket promo code “CUSE” launched for Nuggets-Trail Blazers NBA
+2026-12-16 05:43:27,002 [DEBUG]   Filtered (not relevant): Manlius Pebble Hill rides backcourt stars to victory in Syracuse.com’s Game of t
+2026-12-16 05:43:27,002 [DEBUG]   Filtered (not relevant): Early look at 49ers vs. Chargers prediction, BetMGM odds for Thursday Night Foot
+2026-12-16 05:43:27,003 [DEBUG]   Filtered (not relevant): Upstate’s top brass takes its $450 million ER pitch to skeptical public housing 
+2026-12-16 05:43:27,003 [DEBUG]   Filtered (not relevant): UGG’s big holiday sale has slippers, boots, & more up to 50% off — here’s what’s
+2026-12-16 05:43:27,003 [DEBUG]   Filtered (not relevant): Kalshi referral code “SYRACUSE” $55 bonus launched for NBA tonight
+2026-12-16 05:43:27,004 [DEBUG]   Filtered (not relevant): Here’s why Brooke Shields’ husband was arrested
+2026-12-16 05:43:27,004 [DEBUG]   Filtered (not relevant): Funk band Cameo’s co-founder dead at 73
+2026-12-16 05:43:27,004 [DEBUG]   Filtered (not relevant): The 3D printer everyone is buying for Christmas is $100 off at Best Buy right no
+2026-12-16 05:43:27,004 [DEBUG]   Filtered (not relevant): Walmart shoppers are rushing to buy $106 leather gaming chair with massage funct
+2026-12-16 05:43:27,005 [INFO]   Relevant: Le Moyne College to add women’s flag football as a varsity sport
+2026-12-16 05:43:27,005 [DEBUG]     → Entities: Le Moyne College
+2026-12-16 05:43:30,505 [INFO]     Saved: CTX-NEWS-2026-00350 → CTX-NEWS-2026-00350.json
+2026-12-16 05:43:30,506 [DEBUG]   Filtered (not relevant): ‘Most beautiful coin ever struck’ with ties to Roosevelt sells for $443,250
+2026-12-16 05:43:30,506 [INFO]   Relevant: This $78 walking pad deal at Walmart makes “move more” the easiest New Year’s re
+2026-12-16 05:43:30,506 [DEBUG]     → Keywords: resolution
+2026-12-16 05:43:33,564 [INFO]     Saved: CTX-NEWS-2026-00351 → CTX-NEWS-2026-00351.json
+2026-12-16 05:43:33,565 [DEBUG]   Filtered (not relevant): Tired of your cable bill? DIRECTV offers a simpler fix
+2026-12-16 05:43:33,565 [DEBUG]   Filtered (not relevant): How to watch Buffalo vs. North Texas in Frisco Football Classic for free tonight
+2026-12-16 05:43:33,565 [DEBUG]   Filtered (not relevant): Nordstrom Rack has the cheapest deals on Kate Spade boots, loafers, flats & more
+2026-12-16 05:43:33,566 [DEBUG]   Filtered (not relevant): Syracuse tied a high-temperature record today in an unusual way
+2026-12-16 05:43:33,566 [DEBUG]   Filtered (not relevant): David Letterman has strong opinions about Pat McAfee, Stephen A. Smith
+2026-12-16 05:43:33,566 [DEBUG]   Filtered (not relevant): Kate Spade Outlet’s ‘top gift’ just got a massive price cut, dropping the $359 s
+2026-12-16 05:43:33,567 [DEBUG]   Filtered (not relevant): NY attorney general won’t charge trooper who fatally shot woman in chaotic LaFay
+2026-12-16 05:43:33,567 [DEBUG]   Filtered (not relevant): New Polymarket promo code “CUSE” updates $25 referral promo in time for Tuesday 
+2026-12-16 05:43:33,567 [DEBUG]   Filtered (not relevant): Watch free as Drew Carey marks 20 seasons on 'The Price Is Right'
+2026-12-16 05:43:33,568 [DEBUG]   Filtered (not relevant): Give the gift of great hair! The Dyson Airwrap is nearly $150 off at Target righ
+2026-12-16 05:43:33,568 [DEBUG]   Filtered (not relevant): Santa ditched his sleigh for a helicopter. It didn’t end well
+2026-12-16 05:43:33,568 [DEBUG]   Filtered (not relevant): Enjoy the warmth while it lasts: Northeast temperatures could plunge 40 degrees
+2026-12-16 05:43:33,569 [DEBUG]   Filtered (not relevant): 23 stocking stuffers worth opening first, picked by a mom filling 6 for Christma
+2026-12-16 05:43:33,569 [DEBUG]   Filtered (not relevant): Beloved 1990s drink mix finally back after decades of customer requests
+2026-12-16 05:43:33,569 [DEBUG]   Filtered (not relevant): How to watch the New Jersey Devils vs. New York Rangers for free tonight
+2026-12-16 05:43:33,569 [DEBUG]   Filtered (not relevant): Dear Annie Throwback: Teen son says his phone is his property. But mom is settin
+2026-12-16 05:43:33,570 [DEBUG]   Filtered (not relevant): Gas prices for 12/15/26: National average at $3.39 per gallon, down 43 cents in 
+2026-12-16 05:43:33,570 [DEBUG]   Filtered (not relevant): Auburn police ask for help finding teen missing for 3 weeks
+2026-12-16 05:43:33,570 [DEBUG]   Filtered (not relevant): Pentagon makes major change to how millions access their pay information
+2026-12-16 05:43:33,570 [DEBUG]   Filtered (not relevant): Bills fans won't have to see these uniforms again. Well, at least not Saturday.
+2026-12-16 05:43:33,571 [DEBUG]   Filtered (not relevant): Kate Spade Outlet is practically giving away this adorable leather crossbody at 
+2026-12-16 05:43:33,571 [DEBUG]   Filtered (not relevant): HOKA is blowing out its Bondi 9 sneaker in over 50 colors: Here’s why
+2026-12-16 05:43:33,571 [DEBUG]   Filtered (not relevant): Hotel workers in Africa arrested for allegedly bringing bread, pens to U.S. depo
+2026-12-16 05:43:33,571 [DEBUG]   Filtered (not relevant): Immigration officer charged in shooting death of Alex Pretti
+2026-12-16 05:43:33,572 [DEBUG]   Filtered (not relevant): Which retailers offer same-day delivery on Christmas Eve 2026?
+2026-12-16 05:43:33,572 [DEBUG]   Filtered (not relevant): Rats in beds, blood on walls: Georgetown students describe life inside $15,000 d
+2026-12-16 05:43:33,573 [INFO]   Relevant: Man ticketed after hitting 16-year-old girl with car in Syracuse, police say
+2026-12-16 05:43:33,573 [DEBUG]     → Departments: Syracuse Police Department
+2026-12-16 05:43:33,573 [DEBUG]     → Keywords: syracuse police
+2026-12-16 05:43:37,859 [INFO]     Saved: CTX-NEWS-2026-00352 → CTX-NEWS-2026-00352.json
+2026-12-16 05:43:37,859 [DEBUG]   Filtered (not relevant): ‘Days of Our Lives’ star announces exit, devastating fans
+2026-12-16 05:43:37,859 [DEBUG]   Filtered (not relevant): Woman suspected of setting fire that severely damaged Salina home, deputies say
+2026-12-16 05:43:37,860 [DEBUG]   Filtered (not relevant): Syracuse aquarium sets hours, opens online reservations before opening Friday
+2026-12-16 05:43:37,860 [DEBUG]   Filtered (not relevant): Funeral held for beloved daytime TV host who died at 67
+2026-12-16 05:43:37,861 [INFO] News Scanner Run — 2026-12-16 05:43
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 3
+Filtered (not relevant): 47
+Errors: 0
+
+New records:
+  • Le Moyne College to add women’s flag football as a varsity sport
+  • This $78 walking pad deal at Walmart makes “move more” the easiest New Year’s re
+  • Man ticketed after hitting 16-year-old girl with car in Syracuse, police say
+
