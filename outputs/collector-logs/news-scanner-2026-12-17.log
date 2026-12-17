@@ -1,0 +1,81 @@
+2026-12-17 17:47:08,849 [INFO] ============================================================
+2026-12-17 17:47:08,849 [INFO] News Scanner starting
+2026-12-17 17:47:08,851 [INFO] Fetching: Syracuse.com Politics
+2026-12-17 17:47:09,118 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-17 17:47:09,118 [INFO] Fetching: Syracuse.com Government
+2026-12-17 17:47:09,253 [INFO]   0 new articles from Syracuse.com Government
+2026-12-17 17:47:09,253 [INFO] Fetching: Syracuse.com Local
+2026-12-17 17:47:09,360 [INFO]   0 new articles from Syracuse.com Local
+2026-12-17 17:47:09,360 [INFO] Fetching: Syracuse.com Main
+2026-12-17 17:47:09,476 [INFO]   0 new articles from Syracuse.com Main
+2026-12-17 17:47:09,476 [INFO] Total unique articles across all feeds: 50
+2026-12-17 17:47:09,476 [INFO] New articles (not previously processed): 50
+2026-12-17 17:47:09,589 [DEBUG]   Filtered (not relevant): Teen killed as friends played with gun in Upstate NY home
+2026-12-17 17:47:09,589 [DEBUG]   Filtered (not relevant): ‘The Pitt’ star addresses rumored exit after landing major new role
+2026-12-17 17:47:09,590 [DEBUG]   Filtered (not relevant): Popeyes and caviar? There’s one place you can get both this winter
+2026-12-17 17:47:09,590 [DEBUG]   Filtered (not relevant): Dyson’s V15 Detect cordless vacuum is $300 off at Best Buy
+2026-12-17 17:47:09,590 [DEBUG]   Filtered (not relevant): Walmart’s Garmin Mini 3 dash cam is easy to use, totally discreet & now on sale
+2026-12-17 17:47:09,591 [DEBUG]   Filtered (not relevant): Upstate NY doctor’s arrest sparks outrage, investigation by Hochul
+2026-12-17 17:47:09,591 [DEBUG]   Filtered (not relevant): For the first time, a Hudson River bridge bears a woman’s name
+2026-12-17 17:47:09,591 [DEBUG]   Filtered (not relevant): Fire breaks out on cruise ship in Japan
+2026-12-17 17:47:09,592 [DEBUG]   Filtered (not relevant): Nike’s retro running sneakers are among Google’s hottest gifts of 2026
+2026-12-17 17:47:09,592 [INFO]   Relevant: Today’s obituary: Dr. Richard Loder, 82, was Syracuse University’s former direct
+2026-12-17 17:47:09,592 [DEBUG]     → Entities: Syracuse University
+2026-12-17 17:47:12,746 [INFO]     Saved: CTX-NEWS-2026-00353 → CTX-NEWS-2026-00353.json
+2026-12-17 17:47:12,746 [INFO]   Relevant: Owens handpicks outside consultant for a closer look at $1 billion Syracuse hous
+2026-12-17 17:47:12,746 [DEBUG]     → Keywords: mayor
+2026-12-17 17:47:16,849 [INFO]     Saved: CTX-NEWS-2026-00354 → CTX-NEWS-2026-00354.json
+2026-12-17 17:47:16,850 [DEBUG]   Filtered (not relevant): TikTok faces massive fine over features that keep users scrolling
+2026-12-17 17:47:16,850 [DEBUG]   Filtered (not relevant): Husband found shot dead. Police arrest his wife, 66, and her alleged teen lover
+2026-12-17 17:47:16,850 [DEBUG]   Filtered (not relevant): Boil water order issued for Oswego County village after water main break
+2026-12-17 17:47:16,851 [DEBUG]   Filtered (not relevant): Popular thin crust pizza chain, helped by ‘PeppTron’ robot, has major expansion 
+2026-12-17 17:47:16,851 [DEBUG]   Filtered (not relevant): Apple customers could get $95, but should act fast
+2026-12-17 17:47:16,851 [DEBUG]   Filtered (not relevant): Actor accused of having affair with 20-year-old months after saying ‘I do’
+2026-12-17 17:47:16,851 [DEBUG]   Filtered (not relevant): NFL hopeful, son of former Cowboys QB speaks out after child pornography arrest
+2026-12-17 17:47:16,852 [DEBUG]   Filtered (not relevant): What caused 5 passenger jets to reportedly declare emergencies near Washington?
+2026-12-17 17:47:16,852 [DEBUG]   Filtered (not relevant): Dear Annie: So you think your lover will leave his wife? Here's a way to test th
+2026-12-17 17:47:16,852 [DEBUG]   Filtered (not relevant): Senior Labrador rescued from mountain honored at local Christmas parade
+2026-12-17 17:47:16,852 [DEBUG]   Filtered (not relevant): ‘Avengers’ actor, model split after nearly 2 years together
+2026-12-17 17:47:16,853 [DEBUG]   Filtered (not relevant): Social Security COLA letters are arriving: 3 things to check when you get your n
+2026-12-17 17:47:16,853 [DEBUG]   Filtered (not relevant): Driver shot by ICE officer in Texas pleads guilty to assault charge
+2026-12-17 17:47:16,853 [DEBUG]   Filtered (not relevant): How did a 9-year-old girl end up inside a school HVAC fan? Police investigate
+2026-12-17 17:47:16,854 [DEBUG]   Filtered (not relevant): Lutnick says businesswoman in Nvidia scandal will soon be indicted
+2026-12-17 17:47:16,854 [DEBUG]   Filtered (not relevant): 1-year-old boy found dead in backpack in Texas park; 20-year-old man charged
+2026-12-17 17:47:16,854 [DEBUG]   Filtered (not relevant): Upstate NY school bus aide accused of sexually abusing child during route
+2026-12-17 17:47:16,854 [DEBUG]   Filtered (not relevant): Upstate NY woman pleads guilty in drunk driving crash that killed pedestrian
+2026-12-17 17:47:16,855 [DEBUG]   Filtered (not relevant): Off-duty Upstate NY jail deputy accused of causing head-on crash while drunk
+2026-12-17 17:47:16,855 [DEBUG]   Filtered (not relevant): The feds are forcing immigrant teens into indefinite detention
+2026-12-17 17:47:16,855 [DEBUG]   Filtered (not relevant): Actor found dead on railway tracks at 32
+2026-12-17 17:47:16,855 [DEBUG]   Filtered (not relevant): New York needs insurance reform to restore predictability to housing providers (
+2026-12-17 17:47:16,856 [DEBUG]   Filtered (not relevant): Looking to refresh your home on a budget? Target’s 62% off credenza is the styli
+2026-12-17 17:47:16,856 [DEBUG]   Filtered (not relevant): What happened on ESPN’s ‘NFL Live’ that has some football fans upset?
+2026-12-17 17:47:16,856 [DEBUG]   Filtered (not relevant): Average home price up more than 21% in this Onondaga County town
+2026-12-17 17:47:16,857 [DEBUG]   Filtered (not relevant): Syracuse.com’s 2026-27 boys  hockey rankings (through Dec. 15): 4 newcomers cras
+2026-12-17 17:47:16,857 [DEBUG]   Filtered (not relevant): Traveling for Christmas? These days could be the trickiest
+2026-12-17 17:47:16,857 [DEBUG]   Filtered (not relevant): Over 1,129 flights delayed, 83 canceled amid widespread U.S. travel disruptions
+2026-12-17 17:47:16,858 [DEBUG]   Filtered (not relevant): Stop using this product: Bread sold at Wegmans recalled for possible metal conta
+2026-12-17 17:47:16,858 [DEBUG]   Filtered (not relevant): Polymarket extends $25 promo code “CUSE” for tonight’s NFL and NBA
+2026-12-17 17:47:16,858 [DEBUG]   Filtered (not relevant): Garwey Dual provides LeBron-like highlight in Syracuse win over Canisius
+2026-12-17 17:47:16,858 [DEBUG]   Filtered (not relevant): Why did a Delta flight divert to Alaska? Couple reportedly locked in bathroom
+2026-12-17 17:47:16,859 [DEBUG]   Filtered (not relevant): Bills signing Patriots safety who burned them on a fake punt
+2026-12-17 17:47:16,859 [DEBUG]   Filtered (not relevant): Experts update 49ers vs. Chargers prediction after latest injury reports ahead o
+2026-12-17 17:47:16,860 [DEBUG]   Filtered (not relevant): Last call! Kate Spade Outlet’s holiday sale has designer handbags under $100, bu
+2026-12-17 17:47:16,860 [DEBUG]   Filtered (not relevant): 1,000 pairs at the last minute help annual shoe drive set another record
+2026-12-17 17:47:16,861 [INFO]   Relevant: Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,0
+2026-12-17 17:47:16,861 [DEBUG]     → Entities: Micron Technology
+2026-12-17 17:47:21,442 [INFO]     Saved: CTX-NEWS-2026-00355 → CTX-NEWS-2026-00355.json
+2026-12-17 17:47:21,443 [DEBUG]   Filtered (not relevant): Border barrier puts 6,000-year-old rock art at risk
+2026-12-17 17:47:21,443 [DEBUG]   Filtered (not relevant): Miss Manners: Our neighbor changed his opinion on us after 7 years
+2026-12-17 17:47:21,444 [INFO] News Scanner Run — 2026-12-17 17:47
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 3
+Filtered (not relevant): 47
+Errors: 0
+
+New records:
+  • Today’s obituary: Dr. Richard Loder, 82, was Syracuse University’s former direct
+  • Owens handpicks outside consultant for a closer look at $1 billion Syracuse hous
+  • Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,0
+

@@ -1,0 +1,58 @@
+{
+  "record_id": "CTX-NEWS-2026-00354",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/news/2026/12/owens-handpicks-outside-consultant-for-a-closer-look-at-1-billion-syracuse-housing-project.html",
+  "publication_date": "2026-12-17",
+  "capture_date": "2026-12-17T17:47:16Z",
+  "title": "Owens handpicks outside consultant for a closer look at $1 billion Syracuse housing project",
+  "summary": "Mayor Sharon Owens has engaged an outside consultant specializing in public housing renovation and mixed-income development to conduct an independent review of Syracuse's $1 billion East Adams neighborhood transformation project, which converts the city's public housing complex. This engagement signals potential scrutiny or reassessment of the ongoing initiative.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "housing",
+    "economic-development",
+    "procurement",
+    "initiative-launch",
+    "transparency",
+    "leadership-change"
+  ],
+  "department_refs": [
+    "Office of the Mayor",
+    "Department of Housing and Neighborhood Services"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "East Adams",
+      "type": "system",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "procedural",
+  "political_signal": {
+    "signal_type": "scrutiny",
+    "description": "Mayor's decision to handpick an outside consultant for 'a closer look' at the $1B housing initiative suggests potential concerns about project trajectory, accountability, or need for external validation of approach.",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Dollar amount in headline ($1 billion) extracted; full figure confirmed in body text",
+    "Consultant identity not named in excerpt—may require follow-up for procurement tracking",
+    "East Adams neighborhood transformation is major capital/economic development initiative warranting CIO attention for potential digital/data governance components",
+    "Authors: Renee Fox, Jeremy Boyer (local journalism)",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

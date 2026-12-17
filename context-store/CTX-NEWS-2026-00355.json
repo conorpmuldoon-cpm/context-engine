@@ -1,0 +1,64 @@
+{
+  "record_id": "CTX-NEWS-2026-00355",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html",
+  "publication_date": "2026-12-17",
+  "capture_date": "2026-12-17T17:47:21Z",
+  "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs",
+  "summary": "Micron Technology announces a $25 billion expansion at a second Central New York site, creating 3,000 jobs, while still developing its initial $100 billion chip manufacturing campus in Clay. This major economic development initiative represents significant capital investment and workforce growth for the region.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "economic-development",
+    "business-community",
+    "hiring",
+    "infrastructure",
+    "capital-planning",
+    "announcement",
+    "federal-programs"
+  ],
+  "department_refs": [
+    "Office of the Chief Innovation Officer",
+    "Economic Development"
+  ],
+  "entity_refs": [
+    {
+      "name": "Micron Technology",
+      "type": "organization",
+      "canonical_id": "ORG-MICRON"
+    },
+    {
+      "name": "Mark Weiner",
+      "type": "person",
+      "canonical_id": "PERSON-MARK-WEINER"
+    },
+    {
+      "name": "Town of Clay",
+      "type": "organization",
+      "canonical_id": "ORG-CLAY-NY"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Major semiconductor manufacturing expansion aligns with state/federal CHIPS Act initiatives and regional economic development priorities. Demonstrates continued private sector confidence in Central New York as advanced manufacturing hub.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article date is future-dated (2026-12-17); verify publication authenticity",
+    "Second site location not specified in excerpt; full article likely contains zoning/permitting details relevant to CIO",
+    "Job creation figure (3,000) and investment scale ($25B) are significant metrics for workforce development and infrastructure planning",
+    "Potential infrastructure/IT implications for supporting rapid campus expansion deserve CIO attention",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

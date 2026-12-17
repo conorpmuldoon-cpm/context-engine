@@ -1,0 +1,49 @@
+{
+  "record_id": "CTX-NEWS-2026-00353",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/news/2026/12/todays-obituary-dr-richard-loder-82-was-syracuse-universitys-director-of-native-american-studies.html",
+  "publication_date": "2026-12-17",
+  "capture_date": "2026-12-17T17:47:12Z",
+  "title": "Today’s obituary: Dr. Richard Loder, 82, was Syracuse University’s former director of Native American studies",
+  "summary": "Obituary of Dr. Richard Loder, 82, former director of Native American studies at Syracuse University. Loder made significant contributions to curriculum development at two Central New York higher education institutions. This article has limited direct relevance to city innovation operations but may inform institutional relationship mapping.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "PROVISIONAL:obituary",
+    "PROVISIONAL:higher-education",
+    "historic-preservation"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Dr. Richard Loder",
+      "type": "person",
+      "canonical_id": "PERSON-RICHARD-LODER"
+    },
+    {
+      "name": "Syracuse University",
+      "type": "organization",
+      "canonical_id": "ORG-SU"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is an obituary with minimal operational content relevant to CIO mandate",
+    "No budget, infrastructure, digital services, or policy implications detected",
+    "Syracuse University mentioned as institutional context only",
+    "No city government departments or systems referenced",
+    "Consider for institutional relationship/stakeholder mapping only",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
