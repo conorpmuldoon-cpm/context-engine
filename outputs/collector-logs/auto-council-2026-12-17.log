@@ -1,0 +1,121 @@
+2026-12-17 18:00:20,746 [INFO] === Auto Council Pipeline  ===
+2026-12-17 18:00:20,746 [INFO] Scanning for new council agendas...
+2026-12-17 18:00:20,746 [INFO] Running: scan_agendas
+2026-12-17 18:00:20,746 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/scan_agendas.py
+2026-12-17 18:01:27,002 [INFO] Checking for new council meeting videos...
+2026-12-17 18:01:27,812 [INFO] Found 13 new video(s):
+2026-12-17 18:01:27,812 [INFO]   gt4SeYe48qI — Common Council Study Session 12-16-26 (138 min)
+2026-12-17 18:01:27,812 [INFO]   ZQDzKaVYzLE — Public Works Committee Meeting 12-15-26 (71 min)
+2026-12-17 18:01:27,812 [INFO]   zkTI_6VsQqI — Public Works Committee Meeting 12-15-26 (41 min)
+2026-12-17 18:01:27,812 [INFO]   B7PPlzh0TAs — Joint Economic Development and Neighborhood Preservation Committee Meeting 12-14-26 (78 min)
+2026-12-17 18:01:27,812 [INFO]   6ex4Z1ExM1g — Joint Public Works & Public Safety Committee Meeting 12-08-26 (51 min)
+2026-12-17 18:01:27,812 [INFO]   j3nZ7VIjcdw — Common Council Regular Meeting 12-07-26 (41 min)
+2026-12-17 18:01:27,812 [INFO]   pkXqLWXbkWY — Common Council Study Session 12-07-26 (25 min)
+2026-12-17 18:01:27,812 [INFO]   sZRqJFiWLmc — Common Council Study Session 12-02-26 (65 min)
+2026-12-17 18:01:27,812 [INFO]   KsBrhiyAG4E — Joint Economic Development & Public Works Committee Meeting, Tuesday 11-24-26 (61 min)
+2026-12-17 18:01:27,812 [INFO]   uIgTv1gB0ow — Common Council Regular Meeting 11-23-26 (35 min)
+2026-12-17 18:01:27,812 [INFO]   1XnCcpjlJUA — Common Council Study Session 11-23-26 (9 min)
+2026-12-17 18:01:27,812 [INFO]   xCqzlR6FUtI — Public Safety Committee Meeting 11-19-26 (33 min)
+2026-12-17 18:01:27,812 [INFO]   iGoF1UXJHkY — Common Council Study Session 11-18-26 (65 min)
+2026-12-17 18:01:27,812 [INFO] Limiting to 5 video(s)
+2026-12-17 18:01:27,812 [INFO] Processing: Common Council Study Session 12-16-26 (gt4SeYe48qI)
+2026-12-17 18:01:27,812 [INFO] Running: pull_transcript (gt4SeYe48qI)
+2026-12-17 18:01:27,812 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/pull_transcript.py gt4SeYe48qI
+2026-12-17 18:01:28,613 [DEBUG]   Video ID: gt4SeYe48qI
+2026-12-17 18:01:28,613 [DEBUG]   Fetching transcript...
+2026-12-17 18:01:28,613 [DEBUG]   Error fetching transcript: 
+2026-12-17 18:01:28,613 [DEBUG]   Could not retrieve a transcript for the video https://www.youtube.com/watch?v=gt4SeYe48qI! This is most likely caused by:
+2026-12-17 18:01:28,613 [DEBUG]   
+2026-12-17 18:01:28,613 [DEBUG]   YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+2026-12-17 18:01:28,613 [DEBUG]   - You have done too many requests and your IP has been blocked by YouTube
+2026-12-17 18:01:28,613 [DEBUG]   - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+2026-12-17 18:01:28,613 [DEBUG]   
+2026-12-17 18:01:28,613 [DEBUG]   There are two things you can do to work around this:
+2026-12-17 18:01:28,613 [DEBUG]   1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2026-12-17 18:01:28,613 [DEBUG]   2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+2026-12-17 18:01:28,613 [DEBUG]   
+2026-12-17 18:01:28,613 [DEBUG]   If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-12-17 18:01:28,613 [ERROR]   pull_transcript (gt4SeYe48qI) failed (exit 1)
+2026-12-17 18:01:28,613 [INFO] Processing: Public Works Committee Meeting 12-15-26 (ZQDzKaVYzLE)
+2026-12-17 18:01:28,613 [INFO] Running: pull_transcript (ZQDzKaVYzLE)
+2026-12-17 18:01:28,613 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/pull_transcript.py ZQDzKaVYzLE
+2026-12-17 18:01:29,469 [DEBUG]   Video ID: ZQDzKaVYzLE
+2026-12-17 18:01:29,469 [DEBUG]   Fetching transcript...
+2026-12-17 18:01:29,469 [DEBUG]   Error fetching transcript: 
+2026-12-17 18:01:29,469 [DEBUG]   Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ZQDzKaVYzLE! This is most likely caused by:
+2026-12-17 18:01:29,469 [DEBUG]   
+2026-12-17 18:01:29,469 [DEBUG]   YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+2026-12-17 18:01:29,469 [DEBUG]   - You have done too many requests and your IP has been blocked by YouTube
+2026-12-17 18:01:29,469 [DEBUG]   - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+2026-12-17 18:01:29,469 [DEBUG]   
+2026-12-17 18:01:29,469 [DEBUG]   There are two things you can do to work around this:
+2026-12-17 18:01:29,469 [DEBUG]   1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2026-12-17 18:01:29,469 [DEBUG]   2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+2026-12-17 18:01:29,469 [DEBUG]   
+2026-12-17 18:01:29,469 [DEBUG]   If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-12-17 18:01:29,469 [ERROR]   pull_transcript (ZQDzKaVYzLE) failed (exit 1)
+2026-12-17 18:01:29,469 [INFO] Processing: Public Works Committee Meeting 12-15-26 (zkTI_6VsQqI)
+2026-12-17 18:01:29,469 [INFO] Running: pull_transcript (zkTI_6VsQqI)
+2026-12-17 18:01:29,470 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/pull_transcript.py zkTI_6VsQqI
+2026-12-17 18:01:30,316 [DEBUG]   Video ID: zkTI_6VsQqI
+2026-12-17 18:01:30,316 [DEBUG]   Fetching transcript...
+2026-12-17 18:01:30,316 [DEBUG]   Error fetching transcript: 
+2026-12-17 18:01:30,316 [DEBUG]   Could not retrieve a transcript for the video https://www.youtube.com/watch?v=zkTI_6VsQqI! This is most likely caused by:
+2026-12-17 18:01:30,316 [DEBUG]   
+2026-12-17 18:01:30,316 [DEBUG]   YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+2026-12-17 18:01:30,316 [DEBUG]   - You have done too many requests and your IP has been blocked by YouTube
+2026-12-17 18:01:30,316 [DEBUG]   - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+2026-12-17 18:01:30,316 [DEBUG]   
+2026-12-17 18:01:30,316 [DEBUG]   There are two things you can do to work around this:
+2026-12-17 18:01:30,316 [DEBUG]   1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2026-12-17 18:01:30,316 [DEBUG]   2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+2026-12-17 18:01:30,316 [DEBUG]   
+2026-12-17 18:01:30,316 [DEBUG]   If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-12-17 18:01:30,316 [ERROR]   pull_transcript (zkTI_6VsQqI) failed (exit 1)
+2026-12-17 18:01:30,316 [INFO] Processing: Joint Economic Development and Neighborhood Preservation Committee Meeting 12-14-26 (B7PPlzh0TAs)
+2026-12-17 18:01:30,316 [INFO] Running: pull_transcript (B7PPlzh0TAs)
+2026-12-17 18:01:30,316 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/pull_transcript.py B7PPlzh0TAs
+2026-12-17 18:01:31,220 [DEBUG]   Video ID: B7PPlzh0TAs
+2026-12-17 18:01:31,220 [DEBUG]   Fetching transcript...
+2026-12-17 18:01:31,220 [DEBUG]   Error fetching transcript: 
+2026-12-17 18:01:31,220 [DEBUG]   Could not retrieve a transcript for the video https://www.youtube.com/watch?v=B7PPlzh0TAs! This is most likely caused by:
+2026-12-17 18:01:31,220 [DEBUG]   
+2026-12-17 18:01:31,220 [DEBUG]   YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+2026-12-17 18:01:31,220 [DEBUG]   - You have done too many requests and your IP has been blocked by YouTube
+2026-12-17 18:01:31,220 [DEBUG]   - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+2026-12-17 18:01:31,220 [DEBUG]   
+2026-12-17 18:01:31,220 [DEBUG]   There are two things you can do to work around this:
+2026-12-17 18:01:31,220 [DEBUG]   1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2026-12-17 18:01:31,220 [DEBUG]   2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+2026-12-17 18:01:31,220 [DEBUG]   
+2026-12-17 18:01:31,220 [DEBUG]   If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-12-17 18:01:31,220 [ERROR]   pull_transcript (B7PPlzh0TAs) failed (exit 1)
+2026-12-17 18:01:31,220 [INFO] Processing: Joint Public Works & Public Safety Committee Meeting 12-08-26 (6ex4Z1ExM1g)
+2026-12-17 18:01:31,220 [INFO] Running: pull_transcript (6ex4Z1ExM1g)
+2026-12-17 18:01:31,220 [DEBUG]   Command: /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /home/runner/work/context-engine/context-engine/scripts/pull_transcript.py 6ex4Z1ExM1g
+2026-12-17 18:01:32,956 [DEBUG]   Video ID: 6ex4Z1ExM1g
+2026-12-17 18:01:32,956 [DEBUG]   Fetching transcript...
+2026-12-17 18:01:32,956 [DEBUG]   Error fetching transcript: 
+2026-12-17 18:01:32,956 [DEBUG]   Could not retrieve a transcript for the video https://www.youtube.com/watch?v=6ex4Z1ExM1g! This is most likely caused by:
+2026-12-17 18:01:32,956 [DEBUG]   
+2026-12-17 18:01:32,956 [DEBUG]   YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+2026-12-17 18:01:32,956 [DEBUG]   - You have done too many requests and your IP has been blocked by YouTube
+2026-12-17 18:01:32,956 [DEBUG]   - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+2026-12-17 18:01:32,956 [DEBUG]   
+2026-12-17 18:01:32,956 [DEBUG]   There are two things you can do to work around this:
+2026-12-17 18:01:32,956 [DEBUG]   1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2026-12-17 18:01:32,956 [DEBUG]   2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+2026-12-17 18:01:32,956 [DEBUG]   
+2026-12-17 18:01:32,956 [DEBUG]   If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-12-17 18:01:32,956 [ERROR]   pull_transcript (6ex4Z1ExM1g) failed (exit 1)
+2026-12-17 18:01:32,956 [INFO] 
+==================================================
+2026-12-17 18:01:32,956 [INFO] PIPELINE SUMMARY 
+2026-12-17 18:01:32,956 [INFO]   Videos detected: 5
+2026-12-17 18:01:32,956 [INFO]   Successful: 0
+2026-12-17 18:01:32,956 [INFO]   Failed: 5
+2026-12-17 18:01:32,956 [ERROR]   FAILED: gt4SeYe48qI — pull_transcript failed
+2026-12-17 18:01:32,956 [ERROR]   FAILED: ZQDzKaVYzLE — pull_transcript failed
+2026-12-17 18:01:32,956 [ERROR]   FAILED: zkTI_6VsQqI — pull_transcript failed
+2026-12-17 18:01:32,957 [ERROR]   FAILED: B7PPlzh0TAs — pull_transcript failed
+2026-12-17 18:01:32,957 [ERROR]   FAILED: 6ex4Z1ExM1g — pull_transcript failed
