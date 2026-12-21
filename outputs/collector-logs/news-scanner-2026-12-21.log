@@ -1,0 +1,76 @@
+2026-12-21 20:55:19,992 [INFO] ============================================================
+2026-12-21 20:55:19,992 [INFO] News Scanner starting
+2026-12-21 20:55:19,993 [INFO] Fetching: Syracuse.com Politics
+2026-12-21 20:55:20,697 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-21 20:55:20,697 [INFO] Fetching: Syracuse.com Government
+2026-12-21 20:55:20,924 [INFO]   0 new articles from Syracuse.com Government
+2026-12-21 20:55:20,924 [INFO] Fetching: Syracuse.com Local
+2026-12-21 20:55:21,191 [INFO]   0 new articles from Syracuse.com Local
+2026-12-21 20:55:21,191 [INFO] Fetching: Syracuse.com Main
+2026-12-21 20:55:21,475 [INFO]   0 new articles from Syracuse.com Main
+2026-12-21 20:55:21,475 [INFO] Total unique articles across all feeds: 50
+2026-12-21 20:55:21,475 [INFO] New articles (not previously processed): 50
+2026-12-21 20:55:21,587 [DEBUG]   Filtered (not relevant): Buffalo Tops shooter found guilty of hate crimes
+2026-12-21 20:55:21,588 [DEBUG]   Filtered (not relevant): Man stabbed during fight in Syracuse; 61-year-old woman arrested
+2026-12-21 20:55:21,588 [DEBUG]   Filtered (not relevant): Beloved TV host mourns death of mother after dementia struggle
+2026-12-21 20:55:21,589 [DEBUG]   Filtered (not relevant): Investigators still trying to determine how couple was killed with single bullet
+2026-12-21 20:55:21,589 [DEBUG]   Filtered (not relevant): Angel Mounds still marks winter solstice after 1,000 years
+2026-12-21 20:55:21,590 [DEBUG]   Filtered (not relevant): 6 dead, several in ICU after drinking tainted alcohol at wedding in India
+2026-12-21 20:55:21,590 [DEBUG]   Filtered (not relevant): This space heater is on sale for just $45 right as temperatures drop around the 
+2026-12-21 20:55:21,590 [DEBUG]   Filtered (not relevant): TSA quietly suspends airport program just days before Christmas
+2026-12-21 20:55:21,591 [DEBUG]   Filtered (not relevant): Syracuse’s Ryan Moesch, Amarri Monroe sweep ACC’s weekly honors
+2026-12-21 20:55:21,591 [DEBUG]   Filtered (not relevant): Asking Eric: I tried to be helpful, but now I need boundaries with a neighbor wh
+2026-12-21 20:55:21,591 [DEBUG]   Filtered (not relevant): Former college football coach dies at 88: ‘We’ve lost a legend’
+2026-12-21 20:55:21,591 [DEBUG]   Filtered (not relevant): 21 killed in two separate bus crashes across South Africa in one day
+2026-12-21 20:55:21,592 [DEBUG]   Filtered (not relevant): Forget swiping. Singles are looking for love in Costco's aisles
+2026-12-21 20:55:21,592 [DEBUG]   Filtered (not relevant): Fanatics is giving away a free mini nylon bag before Christmas - here’s how to g
+2026-12-21 20:55:21,592 [DEBUG]   Filtered (not relevant): Frankie Valli’s cause of death confirmed
+2026-12-21 20:55:21,593 [DEBUG]   Filtered (not relevant): Legendary singer’s friend opens up about his final hours: ‘He couldn’t speak, bu
+2026-12-21 20:55:21,593 [DEBUG]   Filtered (not relevant): Is Costco open on Christmas Eve 2026? What to know before you shop
+2026-12-21 20:55:21,593 [INFO]   Relevant: Syracuse men’s lacrosse reveals 2027 schedule
+2026-12-21 20:55:21,593 [DEBUG]     → Entities: Syracuse University
+2026-12-21 20:55:24,371 [ERROR]     Schema error: Schema validation: [] should be non-empty
+2026-12-21 20:55:24,390 [INFO]     Saved: CTX-NEWS-2026-00356 → CTX-NEWS-2026-00356.json
+2026-12-21 20:55:24,390 [DEBUG]   Filtered (not relevant): Have you been automatically registered for the military draft? How to find out
+2026-12-21 20:55:24,391 [DEBUG]   Filtered (not relevant): 'I was hungry': FL man arrested after sleeping inside closed grocery store
+2026-12-21 20:55:24,391 [DEBUG]   Filtered (not relevant): Troopers try to find out who fatally shot Upstate NY dog left by railroad tracks
+2026-12-21 20:55:24,391 [DEBUG]   Filtered (not relevant): Gas prices for 12/21/26: What are you paying to kick off the week of Christmas?
+2026-12-21 20:55:24,392 [DEBUG]   Filtered (not relevant): The KitchenAid stand mixer is $200 off and Target will give you $30 to buy it
+2026-12-21 20:55:24,392 [DEBUG]   Filtered (not relevant): How to watch Michigan vs. Detroit Mercy basketball streaming live for free today
+2026-12-21 20:55:24,393 [DEBUG]   Filtered (not relevant): Brian Schottenheimer called out over alarming Cowboys statistic: ‘It’s unfathoma
+2026-12-21 20:55:24,393 [DEBUG]   Filtered (not relevant): Is Christmas Eve a federal holiday? What Trump’s executive order really means
+2026-12-21 20:55:24,394 [DEBUG]   Filtered (not relevant): Murray State frat brothers accused of torturing animal to death while laughing
+2026-12-21 20:55:24,394 [DEBUG]   Filtered (not relevant): 2 teens arrested in France over alleged plot targeting politicians
+2026-12-21 20:55:24,394 [DEBUG]   Filtered (not relevant): New AP men’s basketball Top 25 is out (How I voted)
+2026-12-21 20:55:24,395 [DEBUG]   Filtered (not relevant): Former NHL star dead at 43 in home accident; Here’s the latest
+2026-12-21 20:55:24,395 [DEBUG]   Filtered (not relevant): How to watch ‘Jersey Boys’ online: Where to stream the Frankie Valli biopic
+2026-12-21 20:55:24,395 [DEBUG]   Filtered (not relevant): T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds
+2026-12-21 20:55:24,396 [DEBUG]   Filtered (not relevant): Duck breast with squash, dates and rosemary
+2026-12-21 20:55:24,396 [DEBUG]   Filtered (not relevant): Chocolate-praline truffles
+2026-12-21 20:55:24,397 [DEBUG]   Filtered (not relevant): ‘Big Brother’ star’s cause of death revealed
+2026-12-21 20:55:24,397 [DEBUG]   Filtered (not relevant): Planet Fitness opens 3,000th gym in N.C.: ‘Milestone’
+2026-12-21 20:55:24,397 [DEBUG]   Filtered (not relevant): Kalshi announces $55 NFL promo code “SYRACUSE” for Christmas week
+2026-12-21 20:55:24,398 [DEBUG]   Filtered (not relevant): DEC temporarily closes popular Central NY hiking trail
+2026-12-21 20:55:24,398 [DEBUG]   Filtered (not relevant): This $480 9-piece knife block just dropped to $100 during Nordstrom’s End-of-Sea
+2026-12-21 20:55:24,399 [DEBUG]   Filtered (not relevant): Airline employees accused of stealing safety-critical plane parts in secret sche
+2026-12-21 20:55:24,399 [DEBUG]   Filtered (not relevant): Popular DJ shot outside a Waffle House
+2026-12-21 20:55:24,399 [DEBUG]   Filtered (not relevant): Father and son died in burning Tesla. A lawsuit says the doors trapped them
+2026-12-21 20:55:24,400 [DEBUG]   Filtered (not relevant): This 25-cent coin sold for nearly $80,000
+2026-12-21 20:55:24,400 [DEBUG]   Filtered (not relevant): Syracuse basketball weekly rankings: NET, KenPom, WAB
+2026-12-21 20:55:24,400 [DEBUG]   Filtered (not relevant): When does the first day of winter begin? What to know about the winter solstice
+2026-12-21 20:55:24,400 [DEBUG]   Filtered (not relevant): Legendary singer dies at 72 after nearly 50-year career
+2026-12-21 20:55:24,401 [DEBUG]   Filtered (not relevant): Bravo star’s husband reveals she’s been in the hospital for 3 weeks after honeym
+2026-12-21 20:55:24,401 [DEBUG]   Filtered (not relevant): Gov. Hochul signs controversial bill adding separate judicial districts for Onon
+2026-12-21 20:55:24,402 [DEBUG]   Filtered (not relevant): What grocery stores are open on Christmas Eve 2026? Aldi hours, ShopRite hours, 
+2026-12-21 20:55:24,402 [DEBUG]   Filtered (not relevant): Smuggling balloons reportedly strike Ryanair plane, forcing airport safety check
+2026-12-21 20:55:24,404 [INFO] News Scanner Run — 2026-12-21 20:55
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • Syracuse men’s lacrosse reveals 2027 schedule
+
