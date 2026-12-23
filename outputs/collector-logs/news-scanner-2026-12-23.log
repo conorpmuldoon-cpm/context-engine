@@ -1,0 +1,79 @@
+2026-12-23 18:49:47,623 [INFO] ============================================================
+2026-12-23 18:49:47,623 [INFO] News Scanner starting
+2026-12-23 18:49:47,625 [INFO] Fetching: Syracuse.com Politics
+2026-12-23 18:49:47,986 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-23 18:49:47,986 [INFO] Fetching: Syracuse.com Government
+2026-12-23 18:49:48,225 [INFO]   0 new articles from Syracuse.com Government
+2026-12-23 18:49:48,225 [INFO] Fetching: Syracuse.com Local
+2026-12-23 18:49:48,426 [INFO]   0 new articles from Syracuse.com Local
+2026-12-23 18:49:48,426 [INFO] Fetching: Syracuse.com Main
+2026-12-23 18:49:48,709 [INFO]   0 new articles from Syracuse.com Main
+2026-12-23 18:49:48,709 [INFO] Total unique articles across all feeds: 50
+2026-12-23 18:49:48,709 [INFO] New articles (not previously processed): 50
+2026-12-23 18:49:48,757 [DEBUG]   Filtered (not relevant): Remains of missing 3-year-old Massachusetts girl found in garbage bags
+2026-12-23 18:49:48,757 [DEBUG]   Filtered (not relevant): Jail inmates rescue grandmother, children from burning house
+2026-12-23 18:49:48,758 [DEBUG]   Filtered (not relevant): Ninja’s popular DualBrew Pro coffee maker dropped to $150, but the 42% discount 
+2026-12-23 18:49:48,758 [DEBUG]   Filtered (not relevant): Last-minute shoppers can snag Apple’s luxurious AirPods Max 2 for rare $150 off 
+2026-12-23 18:49:48,758 [DEBUG]   Filtered (not relevant): U.S. data breach victims could get $2.5K refund
+2026-12-23 18:49:48,759 [DEBUG]   Filtered (not relevant): Missing former NBA champion diagnosed with schizophrenia, ex-wife reveals
+2026-12-23 18:49:48,759 [DEBUG]   Filtered (not relevant): ‘Psychedelic’ pizza chain to open 3 restaurants in major new market
+2026-12-23 18:49:48,759 [DEBUG]   Filtered (not relevant): Beloved national restaurant chain now adding 20% fee for takeout orders
+2026-12-23 18:49:48,759 [DEBUG]   Filtered (not relevant): Reality TV star facing possible eviction on Christmas Eve
+2026-12-23 18:49:48,760 [DEBUG]   Filtered (not relevant): 1 dead in Texas tornado
+2026-12-23 18:49:48,760 [DEBUG]   Filtered (not relevant): Bears Ears reductions fuel Native American land concerns
+2026-12-23 18:49:48,761 [DEBUG]   Filtered (not relevant): See video: Sam Nordquist’s family sobs as prosecutor describes graphic details o
+2026-12-23 18:49:48,761 [DEBUG]   Filtered (not relevant): Music legend dies at 55
+2026-12-23 18:49:48,761 [DEBUG]   Filtered (not relevant): Play Fortnite? Some money might be headed your way
+2026-12-23 18:49:48,761 [DEBUG]   Filtered (not relevant): The Keurig K-Mini Go is 44% off at Target & you can get it in as little as 2 hou
+2026-12-23 18:49:48,762 [DEBUG]   Filtered (not relevant): Krispy Kreme sells business in major market for $60M, 50 new shops planned
+2026-12-23 18:49:48,762 [INFO]   Relevant: Bechtel is holding another job fair to hire  construction workers for Upstate NY
+2026-12-23 18:49:48,762 [DEBUG]     → Entities: Micron Technology
+2026-12-23 18:49:53,306 [INFO]     Saved: CTX-NEWS-2026-00357 → CTX-NEWS-2026-00357.json
+2026-12-23 18:49:53,306 [DEBUG]   Filtered (not relevant): US lost its measles elimination status. CDC reveals how it plans to get it back
+2026-12-23 18:49:53,307 [DEBUG]   Filtered (not relevant): Deadly Peru landslide sweeps away vehicles. Rescuers fear more are trapped
+2026-12-23 18:49:53,307 [DEBUG]   Filtered (not relevant): ShopRite recalls chocolate over ‘life-threatening’ risks
+2026-12-23 18:49:53,307 [DEBUG]   Filtered (not relevant): Dear Annie: Do I confront a longtime friend who regifted my handmade scarf, or j
+2026-12-23 18:49:53,308 [DEBUG]   Filtered (not relevant): This $1,200 self-emptying robot vacuum just dropped to only $390 at Nordstrom
+2026-12-23 18:49:53,308 [DEBUG]   Filtered (not relevant): Clint Eastwood’s daughter shares rare photo of late dad
+2026-12-23 18:49:53,309 [DEBUG]   Filtered (not relevant): Gas prices for 12/23/26: Here’s where gas is the cheapest and most expensive ahe
+2026-12-23 18:49:53,309 [DEBUG]   Filtered (not relevant): Over 2,039 flights delayed, 131 canceled amid widespread U.S. travel disruptions
+2026-12-23 18:49:53,309 [DEBUG]   Filtered (not relevant): What happens when you smoke weed while taking Ozempic or other weight-loss drugs
+2026-12-23 18:49:53,309 [DEBUG]   Filtered (not relevant): Abercrombie is slashing $66 off a puffer coat shoppers say is the perfect in-bet
+2026-12-23 18:49:53,310 [DEBUG]   Filtered (not relevant): Can states ban AR-15 rifles? Supreme Court justices raise major gun rights quest
+2026-12-23 18:49:53,310 [DEBUG]   Filtered (not relevant): Migraines & challenges for kids to have illnesses taken seriously (Enable: The D
+2026-12-23 18:49:53,311 [DEBUG]   Filtered (not relevant): LA woman accused of billing Medicaid for home care while on a cruise
+2026-12-23 18:49:53,311 [DEBUG]   Filtered (not relevant): AL prison guard hid 113 grams of fentanyl in body for inmate lover, officials sa
+2026-12-23 18:49:53,311 [DEBUG]   Filtered (not relevant): 4 arrested in fatal shooting of Florida State college student
+2026-12-23 18:49:53,312 [DEBUG]   Filtered (not relevant): NASA says space is no longer safe, warns astronauts need protection
+2026-12-23 18:49:53,312 [DEBUG]   Filtered (not relevant): Delta passenger gets unexpected spray inside plane before takeoff to Chicago
+2026-12-23 18:49:53,312 [INFO]   Relevant: Syracuse women’s lacrosse unveils 2027 schedule
+2026-12-23 18:49:53,312 [DEBUG]     → Entities: Syracuse University
+2026-12-23 18:49:55,713 [ERROR]     Schema error: Schema validation: [] should be non-empty
+2026-12-23 18:49:55,722 [INFO]     Saved: CTX-NEWS-2026-00358 → CTX-NEWS-2026-00358.json
+2026-12-23 18:49:55,722 [DEBUG]   Filtered (not relevant): Syracuse.com’s weekly girls basketball rankings (through Dec. 22): Statement win
+2026-12-23 18:49:55,722 [DEBUG]   Filtered (not relevant): Tesla allegedly saw danger coming. A doctor still died
+2026-12-23 18:49:55,723 [DEBUG]   Filtered (not relevant): Instant impact: 8 Section III boys, girls hockey rising stars
+2026-12-23 18:49:55,723 [DEBUG]   Filtered (not relevant): Airport booking dispute takes bizarre turn when American strips to underwear in 
+2026-12-23 18:49:55,723 [DEBUG]   Filtered (not relevant): Christmas Eve is a federal holiday in 2026, but will the post office be open?
+2026-12-23 18:49:55,724 [DEBUG]   Filtered (not relevant): Forgot someone on your list? These 26 digital Christmas gifts don’t require ship
+2026-12-23 18:49:55,724 [DEBUG]   Filtered (not relevant): Heavy rain could bring dangerous flooding just before Christmas
+2026-12-23 18:49:55,724 [DEBUG]   Filtered (not relevant): How will a strong Christmas week storm affect travel in Upstate NY?
+2026-12-23 18:49:55,725 [DEBUG]   Filtered (not relevant): Instant impact: 12 Section III boys, girls wrestling rising stars
+2026-12-23 18:49:55,725 [DEBUG]   Filtered (not relevant): Who leaked the Supreme Court abortion ruling? A new clash with DOJ raises questi
+2026-12-23 18:49:55,725 [DEBUG]   Filtered (not relevant): Miss Manners: How do I address my stepdaughter lying about a gift?
+2026-12-23 18:49:55,726 [DEBUG]   Filtered (not relevant): Strong tornadoes possible as severe storms sweep Gulf Coast states
+2026-12-23 18:49:55,726 [DEBUG]   Filtered (not relevant): Update: Wind advisory active for Westchester County Thursday — gusts could peak 
+2026-12-23 18:49:55,726 [DEBUG]   Filtered (not relevant): Want a fresh start on fitness? ClassPass is offering 10 classes and a free first
+2026-12-23 18:49:55,726 [DEBUG]   Filtered (not relevant): Passengers stuck on planes for 9 hours at Seattle airport. What went wrong?
+2026-12-23 18:49:55,770 [INFO] News Scanner Run — 2026-12-23 18:49
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 2
+Filtered (not relevant): 48
+Errors: 0
+
+New records:
+  • Bechtel is holding another job fair to hire  construction workers for Upstate NY
+  • Syracuse women’s lacrosse unveils 2027 schedule
+

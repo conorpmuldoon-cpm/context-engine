@@ -1,0 +1,59 @@
+{
+  "record_id": "CTX-NEWS-2026-00357",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/micron/2026/12/bechtel-is-holding-another-job-fair-to-hire-micron-construction-workers.html",
+  "publication_date": "2026-12-23",
+  "capture_date": "2026-12-23T18:49:53Z",
+  "title": "Bechtel is holding another job fair to hire  construction workers for Upstate NY fab",
+  "summary": "Bechtel, the primary contractor for Micron Technology's semiconductor fabrication plant in Clay, NY, is conducting a January job fair to recruit thousands of construction workers. This ongoing hiring effort signals sustained momentum in a major regional economic development project with significant workforce development implications for Central New York.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "economic-development",
+    "hiring",
+    "workforce-development",
+    "construction-staging",
+    "business-community"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Bechtel",
+      "type": "organization",
+      "canonical_id": "ORG-BECHTEL"
+    },
+    {
+      "name": "Micron Technology",
+      "type": "organization",
+      "canonical_id": "ORG-MICRON"
+    },
+    {
+      "name": "Renee Fox",
+      "type": "person",
+      "canonical_id": "PERSON-RENEE-FOX"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Continued recruitment activity demonstrates sustained private-sector investment and job creation in the region, aligning with municipal economic development objectives.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on private-sector activity (Bechtel/Micron) rather than direct city government action; relevance is indirect but significant for regional economic indicators",
+    "No municipal budget, departmental impacts, or policy changes mentioned",
+    "Date context: Article published December 23, 2026, referencing January job fair (future tense relative to publication)",
+    "Geographic scope: Clay, NY (adjacent to Syracuse proper but within regional economic sphere of influence)",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

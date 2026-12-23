@@ -1,0 +1,41 @@
+{
+  "record_id": "CTX-NEWS-2026-00358",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/orangelacrosse/2026/12/syracuse-womens-lacrosse-unveils-2027-schedule.html",
+  "publication_date": "2026-12-23",
+  "capture_date": "2026-12-23T18:49:55Z",
+  "title": "Syracuse women’s lacrosse unveils 2027 schedule",
+  "summary": "Syracuse University women's lacrosse team released its 2027 competitive schedule. This announcement has no direct relevance to City of Syracuse municipal operations, digital services, or innovation initiatives.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Syracuse University",
+      "type": "organization",
+      "canonical_id": "ORG-SYRACUSE-UNIV"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article concerns university athletics programming, not municipal government or CIO-relevant systems",
+    "No budget, infrastructure, digital services, or policy implications detected",
+    "Article author is Brent Axe, sports journalist",
+    "Recommend exclusion from CIO context library unless university partnership or civic technology angle emerges",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
