@@ -1,0 +1,82 @@
+{
+  "record_id": "CTX-WEB-2026-00197",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/City-News/City-News-2026/2026-12-23-Mayors-Office-News-930AM",
+  "publication_date": "2026-12-23",
+  "capture_date": "2026-12-23T18:58:46Z",
+  "title": "City Announces United Way as New Counseling Partner for Launch of FEC",
+  "summary": "City of Syracuse relaunches the Financial Empowerment Center (FEC) in partnership with United Way of Central New York to provide free financial counseling services to residents. Since 2019, the FEC has served 2,292 residents across 8,540 counseling sessions, helping reduce non-mortgage debt by $8.5M and increase savings by $2.6M. The relaunch expands services to include legacy planning and flexible access via in-person and virtual appointments.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "initiative-launch",
+    "economic-development",
+    "equity",
+    "workforce-development",
+    "residents",
+    "federal-programs",
+    "grants",
+    "intergovernmental"
+  ],
+  "department_refs": [
+    "Department of Neighborhood and Business Development"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "United Way of Central New York",
+      "type": "organization",
+      "canonical_id": "ORG-UWCNY"
+    },
+    {
+      "name": "Cities for Financial Empowerment Fund",
+      "type": "organization",
+      "canonical_id": "ORG-CFE-FUND"
+    },
+    {
+      "name": "Carrie Large",
+      "type": "person",
+      "canonical_id": "PERSON-CARRIE-LARGE"
+    },
+    {
+      "name": "Jonathan Mintz",
+      "type": "person",
+      "canonical_id": "PERSON-JONATHAN-MINTZ"
+    },
+    {
+      "name": "Syracuse Financial Empowerment Center",
+      "type": "system",
+      "canonical_id": "SYS-FEC"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Mayor Owens and City leadership positioning financial stability as core civic priority; alignment with national movement (CFE Fund) suggests strategic focus on resident economic resilience and equity outcomes.",
+    "confidence": "high"
+  },
+  "freshness_class": "medium",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Mechanical extraction errors corrected: Department listed as 'Department of Permits and Development' and 'Department of Finance' — actual department is Department of Neighborhood and Business Development (NBD)",
+    "Dollar amounts corrected: extracted '$8' and '$2' are fragments; actual amounts are $8.5M (debt reduction) and $2.6M (savings increase)",
+    "Author listed as 'Unknown' in metadata but press release attributed to Office of Communications",
+    "Date anomaly: published 2026-12-23 (future date); verify publication timestamp",
+    "Strong outcome metrics provided; recommend cross-reference with NBD performance data systems",
+    "Multi-sector partnership (city + nonprofit + national fund) indicates mature intergovernmental initiative",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

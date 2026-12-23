@@ -1,0 +1,53 @@
+{
+  "record_id": "CTX-WEB-2026-00198",
+  "source_agent": "website_monitor",
+  "source_type": "press_release",
+  "source_url": "https://www.syr.gov/News/Traffic-Infrastructure-News/Traffic-Infrastructure-2026/2026-12-22-City-of-Syracuse-to-Close-Offices-in-Observance-of-Christmas-Day",
+  "publication_date": "2026-12-22",
+  "capture_date": "2026-12-23T18:58:57Z",
+  "title": "City of Syracuse to Close Offices in Observance of Christmas Day",
+  "summary": "City of Syracuse will close administrative offices on Christmas Day (December 25, 2026). Waste collection services will be delayed by one day, with Friday collections moved to Saturday. Metered parking will be free, and emergency services remain available via phone and digital channels.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement",
+    "recurring",
+    "service-requests",
+    "residents",
+    "infrastructure"
+  ],
+  "department_refs": [
+    "Department of Public Works"
+  ],
+  "entity_refs": [
+    {
+      "name": "Sharon F. Owens",
+      "type": "person",
+      "canonical_id": "PERSON-SHARON-OWENS"
+    },
+    {
+      "name": "City of Syracuse",
+      "type": "organization",
+      "canonical_id": "ORG-CITY-SYRACUSE"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "procedural",
+  "political_signal": null,
+  "freshness_class": "medium",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article tagged as 'Traffic & Infrastructure News' but content is primarily service continuity/holiday operations announcement",
+    "No CIO-specific digital transformation, technology policy, or innovation initiatives detected",
+    "Relevant to CIO: SYRCityline app and online portal remain operational during office closure; demonstrates digital-first service delivery continuity",
+    "Author field marked unknown; content appears to be routine administrative communication",
+    "URL categorization as 'Traffic-Infrastructure-2026' may be organizational artifact rather than content match",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

@@ -1,0 +1,27 @@
+2026-12-23 18:58:21,328 [INFO] ============================================================
+2026-12-23 18:58:21,329 [INFO] Website Monitor starting
+2026-12-23 18:58:21,945 [INFO] Scanning: News (https://www.syr.gov/News)
+2026-12-23 18:58:21,961 [INFO]   Navigating to https://www.syr.gov/News
+2026-12-23 18:58:26,638 [INFO]   Found 10 article links in News
+2026-12-23 18:58:31,638 [DEBUG]   Fetching: https://www.syr.gov/News/City-News/City-News-2026/2026-12-23-Mayors-Office-News-930AM
+2026-12-23 18:58:46,463 [INFO]     Saved: CTX-WEB-2026-00197 → CTX-WEB-2026-00197.json
+2026-12-23 18:58:46,463 [DEBUG]   Fetching: https://www.syr.gov/News/Traffic-Infrastructure-News/Traffic-Infrastructure-2026/2026-12-22-City-of-Syracuse-to-Close-Offices-in-Observance-of-Christmas-Day
+2026-12-23 18:58:57,503 [INFO]     Saved: CTX-WEB-2026-00198 → CTX-WEB-2026-00198.json
+2026-12-23 18:58:57,503 [INFO] Scanning: Announcements (https://www.syr.gov/Announcements)
+2026-12-23 18:58:57,503 [INFO]   Navigating to https://www.syr.gov/Announcements
+2026-12-23 18:59:00,974 [INFO]   Found 0 article links in Announcements
+2026-12-23 18:59:05,974 [INFO] Scanning: Public Notices (https://www.syr.gov/Public-Notices)
+2026-12-23 18:59:05,975 [INFO]   Navigating to https://www.syr.gov/Public-Notices
+2026-12-23 18:59:09,248 [INFO]   Found 0 article links in Public Notices
+2026-12-23 18:59:14,282 [INFO] Website Monitor Run — 2026-12-23 18:59
+==================================================
+Sections scanned: 3
+New pages found: 2
+Saved as records: 2
+Already processed: 8
+Errors: 0
+
+New records:
+  • City Announces United Way as New Counseling Partner for Launch of FEC
+  • City of Syracuse to Close Offices in Observance of Christmas Day
+
