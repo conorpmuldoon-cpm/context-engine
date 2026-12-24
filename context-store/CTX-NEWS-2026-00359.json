@@ -1,0 +1,52 @@
+{
+  "record_id": "CTX-NEWS-2026-00359",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/syracuse-university/2026/12/beloved-syracuse-university-prof-dies-after-56-years-teaching-do-well-and-do-good.html",
+  "publication_date": "2026-12-24",
+  "capture_date": "2026-12-24T18:28:57Z",
+  "title": "Beloved Syracuse University prof dies after 56 years teaching: ‘Do well and do good’",
+  "summary": "Obituary for Syracuse University Professor Bill Coplin, who taught for 56 years and became known for strict classroom discipline and civic engagement principles. While the article highlights his teaching legacy and viral classroom moment, it has minimal relevance to city innovation operations.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "PROVISIONAL:obituary",
+    "PROVISIONAL:education-legacy"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Bill Coplin",
+      "type": "person",
+      "canonical_id": "PERSON-BILL-COPLIN"
+    },
+    {
+      "name": "Syracuse University",
+      "type": "organization",
+      "canonical_id": "ORG-SYRACUSE-UNIVERSITY"
+    },
+    {
+      "name": "Emalyn Muzzy",
+      "type": "person",
+      "canonical_id": "PERSON-EMALYN-MUZZY"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is an obituary/tribute with no direct city government operations relevance",
+    "No mechanical extraction of budget, policy, or administrative content warranted",
+    "Syracuse University is an independent institution; limited city CIO oversight jurisdiction",
+    "Consider deprioritizing for routine innovation operations analysis",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
