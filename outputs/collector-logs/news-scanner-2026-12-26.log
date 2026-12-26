@@ -1,0 +1,76 @@
+2026-12-26 17:29:52,135 [INFO] ============================================================
+2026-12-26 17:29:52,135 [INFO] News Scanner starting
+2026-12-26 17:29:52,136 [INFO] Fetching: Syracuse.com Politics
+2026-12-26 17:29:52,599 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-26 17:29:52,599 [INFO] Fetching: Syracuse.com Government
+2026-12-26 17:29:52,792 [INFO]   0 new articles from Syracuse.com Government
+2026-12-26 17:29:52,792 [INFO] Fetching: Syracuse.com Local
+2026-12-26 17:29:52,967 [INFO]   0 new articles from Syracuse.com Local
+2026-12-26 17:29:52,967 [INFO] Fetching: Syracuse.com Main
+2026-12-26 17:29:53,137 [INFO]   0 new articles from Syracuse.com Main
+2026-12-26 17:29:53,137 [INFO] Total unique articles across all feeds: 50
+2026-12-26 17:29:53,137 [INFO] New articles (not previously processed): 50
+2026-12-26 17:29:53,185 [DEBUG]   Filtered (not relevant): Beloved pop singer dies at 46. Here’s the latest
+2026-12-26 17:29:53,186 [DEBUG]   Filtered (not relevant): How to watch Man City vs. Newcastle streaming live for free today
+2026-12-26 17:29:53,186 [DEBUG]   Filtered (not relevant): Polymarket Promo Code “CUSE” unlocks $70 bonus for Virginia-Northwestern Pinstri
+2026-12-26 17:29:53,186 [DEBUG]   Filtered (not relevant): Reality TV star's cause of death revealed
+2026-12-26 17:29:53,187 [DEBUG]   Filtered (not relevant): Chevy Chase’s wife gives health update on iconic actor
+2026-12-26 17:29:53,187 [DEBUG]   Filtered (not relevant): Clint Eastwood's son releases statement on actor's death
+2026-12-26 17:29:53,188 [DEBUG]   Filtered (not relevant): Dear Annie: My wife’s jealousy means turning down events with friends
+2026-12-26 17:29:53,188 [DEBUG]   Filtered (not relevant): 5 major  Social Security changes for 2027: Will retirees get more money in the n
+2026-12-26 17:29:53,188 [DEBUG]   Filtered (not relevant): Got an Amazon gift card for Christmas? These 19 bestsellers are worth buying
+2026-12-26 17:29:53,188 [DEBUG]   Filtered (not relevant): Why Social Security is sending out 2 payments to some beneficiaries this month
+2026-12-26 17:29:53,189 [INFO]   Relevant: Want your 2027 resolutions to actually stick? Papier has a planner for that and 
+2026-12-26 17:29:53,189 [DEBUG]     → Keywords: resolution
+2026-12-26 17:29:56,105 [ERROR]     Schema error: Schema validation: [] should be non-empty
+2026-12-26 17:29:56,120 [INFO]     Saved: CTX-NEWS-2026-00360 → CTX-NEWS-2026-00360.json
+2026-12-26 17:29:56,120 [DEBUG]   Filtered (not relevant): Liverpool faces Hull City today: How to watch live for free
+2026-12-26 17:29:56,121 [DEBUG]   Filtered (not relevant): Firefighters respond to early-morning house fire in DeWitt
+2026-12-26 17:29:56,121 [DEBUG]   Filtered (not relevant): Ask Mayo Clinic: How common are blood clots and how can I prevent them?
+2026-12-26 17:29:56,121 [DEBUG]   Filtered (not relevant): Trump’s border wall threatens cacti of spiritual importance for a Native America
+2026-12-26 17:29:56,122 [DEBUG]   Filtered (not relevant): Miss Manners: Was my brother being passive-aggressive and snobby?
+2026-12-26 17:29:56,122 [DEBUG]   Filtered (not relevant): 'I wasn't here last year': DJ Moore's response says it all after Bills beat Bron
+2026-12-26 17:29:56,123 [DEBUG]   Filtered (not relevant): Once the wrapping paper is gone, Joybird’s 40% off Year End Sale makes a living 
+2026-12-26 17:29:56,123 [DEBUG]   Filtered (not relevant): Instant impact: 17 Section III boys, girls bowling rising stars
+2026-12-26 17:29:56,123 [DEBUG]   Filtered (not relevant): How much do NFL announcers make? Tom Brady’s reported pay stands out
+2026-12-26 17:29:56,123 [DEBUG]   Filtered (not relevant): Instant impact: 17 Section III winter girls volleyball rising stars
+2026-12-26 17:29:56,124 [DEBUG]   Filtered (not relevant): Everton and Sunderland meet in a Premier League showdown: Watch live for free
+2026-12-26 17:29:56,124 [DEBUG]   Filtered (not relevant): Dear Abby: Uncle's estranged kids won't attend his memorial - want me to send th
+2026-12-26 17:29:56,125 [DEBUG]   Filtered (not relevant): Who are the former NFL referees on TV, and can they actually change a call?
+2026-12-26 17:29:56,125 [DEBUG]   Filtered (not relevant): Section III high school sports schedule for Dec. 26
+2026-12-26 17:29:56,125 [DEBUG]   Filtered (not relevant): 19 killed in stampede at Christmas charity event in Nigeria
+2026-12-26 17:29:56,125 [DEBUG]   Filtered (not relevant): 6 Emmy-winning TV shows to binge watch right now
+2026-12-26 17:29:56,126 [DEBUG]   Filtered (not relevant): Look back at our top 10 most-read ‘House of the Week’ features from 2026
+2026-12-26 17:29:56,131 [DEBUG]   Filtered (not relevant): NY Ski Conditions for Saturday, December 26
+2026-12-26 17:29:56,132 [DEBUG]   Filtered (not relevant): New Year’s Eve hosting just got easier with Boarderie’s ready-to-serve charcuter
+2026-12-26 17:29:56,132 [DEBUG]   Filtered (not relevant): Someone wants your airplane seat? Here’s when you can say no and when you can’t
+2026-12-26 17:29:56,132 [DEBUG]   Filtered (not relevant): Today’s horoscope: Virgo - Move things around to suit your needs (Dec. 26, 2026)
+2026-12-26 17:29:56,132 [DEBUG]   Filtered (not relevant): Apple’s iPhone 18 might feature cheaper material
+2026-12-26 17:29:56,133 [DEBUG]   Filtered (not relevant): Half of Syracuse students felt they didn’t belong. A daily class is improving th
+2026-12-26 17:29:56,133 [DEBUG]   Filtered (not relevant): Punk rock band reunites with original singer for first time in 15 years
+2026-12-26 17:29:56,133 [DEBUG]   Filtered (not relevant): Feeling sick before a flight? Here’s when airlines can legally refuse boarding
+2026-12-26 17:29:56,133 [DEBUG]   Filtered (not relevant): Asking Eric: Stepmom shamed us for arriving to my dad's hospital bedside empty-h
+2026-12-26 17:29:56,134 [DEBUG]   Filtered (not relevant): Benihana is going fast-casual — and yes, they're skipping the flaming onion volc
+2026-12-26 17:29:56,134 [DEBUG]   Filtered (not relevant): Watch Leed United vs. Aston Villa streaming live for free today
+2026-12-26 17:29:56,134 [DEBUG]   Filtered (not relevant): Christmas morning fire rips through Elbridge home, kills 3 pets, displaces 5 peo
+2026-12-26 17:29:56,135 [DEBUG]   Filtered (not relevant): COVID and flu at once? Why getting both viruses could make you even sicker this 
+2026-12-26 17:29:56,135 [DEBUG]   Filtered (not relevant): AR-15 or machine gun? Why one key difference changes how federal gun laws apply
+2026-12-26 17:29:56,136 [DEBUG]   Filtered (not relevant): Winter storm watch issued for Otsego and Delaware counties for Monday and Tuesda
+2026-12-26 17:29:56,136 [DEBUG]   Filtered (not relevant): Winter storm watch affecting parts of Upstate NY Monday and Tuesday
+2026-12-26 17:29:56,137 [DEBUG]   Filtered (not relevant): Winter storm watch affecting North Country Monday and Tuesday — as much as 16 in
+2026-12-26 17:29:56,137 [DEBUG]   Filtered (not relevant): Why Jason Kelce will share the NFL broadcast booth with two familiar voices
+2026-12-26 17:29:56,137 [DEBUG]   Filtered (not relevant): Flood watch active for Hudson Valley Monday and Tuesday caused by significant ra
+2026-12-26 17:29:56,138 [DEBUG]   Filtered (not relevant): COVID wastewater levels are high across the US. What that means after Christmas
+2026-12-26 17:29:56,138 [DEBUG]   Filtered (not relevant): Flood watch issued for Dutchess County for Monday and Tuesday due to prolonged d
+2026-12-26 17:29:56,138 [DEBUG]   Filtered (not relevant): Delta flight carrying 196 people leaves taxiway during Christmas Eve snowstorm
+2026-12-26 17:29:56,140 [INFO] News Scanner Run — 2026-12-26 17:29
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • Want your 2027 resolutions to actually stick? Papier has a planner for that and 
+

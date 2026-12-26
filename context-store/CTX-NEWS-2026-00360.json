@@ -1,0 +1,46 @@
+{
+  "record_id": "CTX-NEWS-2026-00360",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/shopping/2026/12/want-your-2027-resolutions-to-actually-stick-papier-has-a-planner-for-that-and-its-20-off-right-now.html",
+  "publication_date": "2026-12-26",
+  "capture_date": "2026-12-26T17:29:56Z",
+  "title": "Want your 2027 resolutions to actually stick? Papier has a planner for that and it’s 20% off right now",
+  "summary": "This article is a shopping promotion for Papier planners with a 20% discount, published on Syracuse.com. The content focuses on personal productivity and New Year's resolutions rather than city government operations, services, or policy.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Papier",
+      "type": "organization",
+      "canonical_id": "ORG-PAPIER"
+    },
+    {
+      "name": "Mikhayla Dunaj",
+      "type": "person",
+      "canonical_id": "PERSON-MIKHAYLA-DUNAJ"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is a commercial advertisement/product promotion, not municipal government content",
+    "Published on syracuse.com but lacks relevance to City of Syracuse operations, policy, or services",
+    "No actionable intelligence for Chief Innovation Officer",
+    "Consider filtering out retail/shopping promotional content in future indexing",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
