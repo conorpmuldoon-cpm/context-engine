@@ -1,0 +1,52 @@
+2026-12-26 17:48:02,074 [INFO] === Agenda Scanner  — 2026 ===
+2026-12-26 17:48:02,074 [INFO] Already processed: 15 agendas
+2026-12-26 17:48:02,190 [INFO] Fetching agenda listing page for 2026...
+2026-12-26 17:48:07,927 [INFO]   Found 42 meeting page(s) for 2026
+2026-12-26 17:48:10,303 [DEBUG]   2026-01-05 Common Council Organizational Meeting (2026-01-05): already processed
+2026-12-26 17:48:12,979 [DEBUG]   2026-01-07 Common Council Study Session (2026-01-12): already processed
+2026-12-26 17:48:15,305 [DEBUG]   2026-01-12 Common Council Regular Meeting (2026-01-12): already processed
+2026-12-26 17:48:17,455 [DEBUG]   2026-01-12 Common Council Study Session (2026-01-12): already processed
+2026-12-26 17:48:19,779 [DEBUG]   2026-01-21 Common Council Study Session (2026-01-26): already processed
+2026-12-26 17:48:22,082 [DEBUG]   2026-01-26 Common Council Public Hearing: no agenda PDF found
+2026-12-26 17:48:24,314 [DEBUG]   2026-01-26 Common Council Regular Meeting (2026-01-26): already processed
+2026-12-26 17:48:26,824 [DEBUG]   2026-01-26 Common Council Study Session (2026-01-26): already processed
+2026-12-26 17:48:29,978 [DEBUG]   2026-02-04 Common Council Study Session (2026-02-09): already processed
+2026-12-26 17:48:32,146 [DEBUG]   2026-02-09 Common Council Regular Meeting (2026-02-09): already processed
+2026-12-26 17:48:34,586 [DEBUG]   2026-02-09 Common Council Study Session (2026-02-09): already processed
+2026-12-26 17:48:36,680 [DEBUG]   2026-02-18 Common Council Study Session (2026-02-23): already processed
+2026-12-26 17:48:39,353 [DEBUG]   2026-02-19 Common Council Town Hall: no agenda PDF found
+2026-12-26 17:48:41,499 [DEBUG]   2026-02-23 Common Council Regular Meeting (2026-02-23): already processed
+2026-12-26 17:48:43,864 [DEBUG]   2026-02-23 Common Council Study Session (2026-02-23): already processed
+2026-12-26 17:48:46,354 [DEBUG]   2026-03-04 Common Council Study Session (2026-03-09): already processed
+2026-12-26 17:48:48,556 [DEBUG]   2026-03-09 Common Council Public Hearing: no agenda PDF found
+2026-12-26 17:48:51,594 [DEBUG]   2026-03-09 Common Council Regular Meeting (2026-03-09): already processed
+2026-12-26 17:48:53,827 [DEBUG]   2026-03-09 Common Council Study Session (2026-03-09): already processed
+2026-12-26 17:48:56,033 [DEBUG]   2026-03-18 Common Council Study Session (2026-03-23): already processed
+2026-12-26 17:48:58,136 [DEBUG]   2026-03-23 Common Council Regular Meeting (2026-03-23): already processed
+2026-12-26 17:49:00,277 [DEBUG]   2026-03-23 Common Council Study Session (2026-03-23): already processed
+2026-12-26 17:49:02,695 [DEBUG]   2026-04-01 Common Council Study Session (2026-04-06): already processed
+2026-12-26 17:49:04,851 [DEBUG]   2026-04-06 Common Council Regular Meeting (2026-04-06): already processed
+2026-12-26 17:49:06,917 [DEBUG]   2026-04-06 Common Council Study Session (2026-04-06): already processed
+2026-12-26 17:49:09,316 [DEBUG]   2026-04-15 Common Council Study Session (2026-04-20): already processed
+2026-12-26 17:49:11,998 [DEBUG]   2026-04-20 Common Council Regular Meeting (2026-04-20): already processed
+2026-12-26 17:49:14,144 [DEBUG]   2026-04-20 Common Council Study Session (2026-04-20): already processed
+2026-12-26 17:49:16,331 [DEBUG]   2026-04-29 Common Council Study Session (2026-05-04): already processed
+2026-12-26 17:49:18,689 [DEBUG]   2026-05-04 Common Council Regular Meeting (2026-05-04): already processed
+2026-12-26 17:49:21,074 [DEBUG]   2026-05-04 Common Council Study Session (2026-05-04): already processed
+2026-12-26 17:49:23,349 [DEBUG]   2026-05-08 Common Council SPECIAL MEETING (2026-05-08): already processed
+2026-12-26 17:49:25,922 [DEBUG]   2026-05-13 Common Council Study Session (2026-05-18): already processed
+2026-12-26 17:49:28,182 [DEBUG]   2026-05-18 Common Council Regular Meeting (2026-05-18): already processed
+2026-12-26 17:49:30,475 [DEBUG]   2026-05-18 Common Council Study Session (2026-05-18): already processed
+2026-12-26 17:49:32,551 [DEBUG]   2026-05-27 Common Council Special Meeting (2026-05-27): already processed
+2026-12-26 17:49:34,663 [DEBUG]   2026-05-27 Common Council Study Session (2026-06-01): already processed
+2026-12-26 17:49:37,222 [DEBUG]   2026-06-01 Common Council Regular Meeting (2026-06-01): already processed
+2026-12-26 17:49:39,389 [DEBUG]   2026-06-01 Common Council Study Session (2026-06-01): already processed
+2026-12-26 17:49:41,734 [DEBUG]   2026-10-21 Common Council Study Session (2026-10-26): already processed
+2026-12-26 17:49:44,413 [DEBUG]   Common Council Regular Meeting (2026-10-26): already processed
+2026-12-26 17:49:46,695 [DEBUG]   2026-10-26 Common Council Study Session (2026-10-26): already processed
+2026-12-26 17:49:46,695 [INFO] 
+==================================================
+2026-12-26 17:49:46,695 [INFO] AGENDA SCANNER SUMMARY 
+2026-12-26 17:49:46,695 [INFO]   Meeting pages checked: 42
+2026-12-26 17:49:46,695 [INFO]   New agendas parsed: 0
+2026-12-26 17:49:46,695 [INFO]   Skipped (already processed or no PDF): 42
