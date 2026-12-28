@@ -1,0 +1,46 @@
+{
+  "record_id": "CTX-NEWS-2026-00363",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/shopping/2026/12/amazons-best-screen-free-fitness-bands-are-as-low-as-90-selling-like-crazy-for-resolution-season.html",
+  "publication_date": "2026-12-28",
+  "capture_date": "2026-12-28T22:09:26Z",
+  "title": "Amazon’s best screen-free fitness bands are as low as $90 & selling like crazy for resolution season",
+  "summary": "Consumer retail article about Amazon fitness wearables trending during New Year's resolution season. No direct municipal relevance; mentions market shift toward screen-free activity trackers as growing wearables category.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "trending"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Amazon",
+      "type": "organization",
+      "canonical_id": "ORG-AMAZON"
+    },
+    {
+      "name": "Danielle Halibey",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is consumer/retail focused with no discernible Syracuse municipal government context",
+    "No budget, policy, infrastructure, or departmental implications detected",
+    "Published by syracuse.com but content is national consumer trend reporting",
+    "Flagged as 'trending' tag only due to resolution season timing; recommend excluding from future CIO briefings unless wellness initiative context emerges",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

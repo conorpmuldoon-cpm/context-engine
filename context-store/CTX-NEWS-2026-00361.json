@@ -1,0 +1,56 @@
+{
+  "record_id": "CTX-NEWS-2026-00361",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/crime/2026/12/syracuse-police-solve-44-year-old-murder-case-family-says.html",
+  "publication_date": "2026-12-28",
+  "capture_date": "2026-12-28T22:09:18Z",
+  "title": "Syracuse police solve 44-year-old murder case, family says",
+  "summary": "Syracuse Police Department has resolved a 44-year-old homicide case from 1982. This cold case closure represents a significant public safety achievement and demonstrates investigative capacity. The resolution may have implications for case management practices and cold case protocols within the department.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "police",
+    "crime-data",
+    "investigation",
+    "resolved",
+    "transparency"
+  ],
+  "department_refs": [
+    "Syracuse Police Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "Vince Gasparini",
+      "type": "person",
+      "canonical_id": null
+    },
+    {
+      "name": "Anne Hayes",
+      "type": "person",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "positive",
+  "political_signal": {
+    "signal_type": "priority_alignment",
+    "description": "Cold case resolution aligns with public safety priorities and demonstrates effective resource allocation toward unsolved homicides. Positive community impact through case closure.",
+    "confidence": "high"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article content minimal; full details not provided in excerpt",
+    "Case age (44 years, 1982-2026) suggests potential use of modern investigative techniques or new evidence",
+    "Family confirmation indicates victim identity and community notification completed",
+    "No budget, resource allocation, or technology details mentioned; CIO relevance may involve digital forensics, records systems, or data analytics capabilities",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}

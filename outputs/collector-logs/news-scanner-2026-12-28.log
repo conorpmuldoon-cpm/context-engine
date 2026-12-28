@@ -1,0 +1,83 @@
+2026-12-28 22:09:13,714 [INFO] ============================================================
+2026-12-28 22:09:13,714 [INFO] News Scanner starting
+2026-12-28 22:09:13,715 [INFO] Fetching: Syracuse.com Politics
+2026-12-28 22:09:14,099 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-28 22:09:14,099 [INFO] Fetching: Syracuse.com Government
+2026-12-28 22:09:14,383 [INFO]   0 new articles from Syracuse.com Government
+2026-12-28 22:09:14,383 [INFO] Fetching: Syracuse.com Local
+2026-12-28 22:09:14,593 [INFO]   0 new articles from Syracuse.com Local
+2026-12-28 22:09:14,593 [INFO] Fetching: Syracuse.com Main
+2026-12-28 22:09:14,831 [INFO]   0 new articles from Syracuse.com Main
+2026-12-28 22:09:14,831 [INFO] Total unique articles across all feeds: 50
+2026-12-28 22:09:14,831 [INFO] New articles (not previously processed): 50
+2026-12-28 22:09:14,965 [DEBUG]   Filtered (not relevant): Dear Annie: Last child left for college, and suddenly our happy marriage feels s
+2026-12-28 22:09:14,966 [DEBUG]   Filtered (not relevant): Watch Detroit Lions vs. New York Giants Monday Night Football live for free
+2026-12-28 22:09:14,966 [INFO]   Relevant: Syracuse police solve 44-year-old murder case, family says
+2026-12-28 22:09:14,966 [DEBUG]     → Departments: Syracuse Police Department
+2026-12-28 22:09:14,966 [DEBUG]     → Keywords: syracuse police
+2026-12-28 22:09:18,762 [INFO]     Saved: CTX-NEWS-2026-00361 → CTX-NEWS-2026-00361.json
+2026-12-28 22:09:18,763 [DEBUG]   Filtered (not relevant): HOKA is bringing back the beloved Rincon 3 from the vault and it’s $99 while lim
+2026-12-28 22:09:18,763 [DEBUG]   Filtered (not relevant): Hollywood legend dies at 101
+2026-12-28 22:09:18,764 [DEBUG]   Filtered (not relevant): How to watch the Buffalo Sabres vs. Detroit Red Wings for free from anywhere ton
+2026-12-28 22:09:18,764 [DEBUG]   Filtered (not relevant): Watch the ball drop in crystal-clear picture with this best-ever deal on Sony's 
+2026-12-28 22:09:18,765 [DEBUG]   Filtered (not relevant): See homes sold in six Central NY counties, Dec. 14 to 20
+2026-12-28 22:09:18,765 [DEBUG]   Filtered (not relevant): Score best-selling $120 Cozy Haven x Vera Luxury Bubble Faux Fur Throw Blanket f
+2026-12-28 22:09:18,766 [DEBUG]   Filtered (not relevant): Panama offering (again) to host talks between US and Cuba after Monday’s militar
+2026-12-28 22:09:18,766 [DEBUG]   Filtered (not relevant): He sent back a $37 steak and posted about it. His own employee wasn't impressed.
+2026-12-28 22:09:18,767 [DEBUG]   Filtered (not relevant): CA teens as old as 16 may still need booster seats under new law
+2026-12-28 22:09:18,767 [DEBUG]   Filtered (not relevant): A January snowstorm? Here's why the East Coast forecast isn't so clear
+2026-12-28 22:09:18,768 [DEBUG]   Filtered (not relevant): Kalshi extends $55 holiday Promo Code “SYRACUSE” for Monday Night Football
+2026-12-28 22:09:18,769 [DEBUG]   Filtered (not relevant): Giants vs. Lions final MNF predictions: Lions chase the Bears as Giants arrive s
+2026-12-28 22:09:18,769 [DEBUG]   Filtered (not relevant): Syracuse’s Ryan Moesch sweeps ACC’s weekly awards
+2026-12-28 22:09:18,769 [INFO]   Relevant: National Grid seeks another Upstate rate hike as affordability concerns mount
+2026-12-28 22:09:18,769 [DEBUG]     → Entities: National Grid
+2026-12-28 22:09:23,220 [WARNING]     Tag issue: Unknown tag 'advocacy' not in taxonomy
+2026-12-28 22:09:23,232 [INFO]     Saved: CTX-NEWS-2026-00362 → CTX-NEWS-2026-00362.json
+2026-12-28 22:09:23,232 [DEBUG]   Filtered (not relevant): Miss Manners: How should the leftovers get divided after a family holiday?
+2026-12-28 22:09:23,233 [DEBUG]   Filtered (not relevant): Coastal flood warning affecting Westchester County until Monday evening
+2026-12-28 22:09:23,233 [DEBUG]   Filtered (not relevant): Country music star’s marriage ends 7 months after wedding
+2026-12-28 22:09:23,233 [DEBUG]   Filtered (not relevant): SU football loses veteran DE to transfer portal
+2026-12-28 22:09:23,234 [DEBUG]   Filtered (not relevant): Delta passenger loses wedding ring in airplane toilet. Here’s what happened next
+2026-12-28 22:09:23,234 [DEBUG]   Filtered (not relevant): Popular fast-food seafood chain debuts $6 value meal featuring its ‘best-kept se
+2026-12-28 22:09:23,235 [DEBUG]   Filtered (not relevant): Ozempic, Wegovy linked to rare vision loss. What a study found
+2026-12-28 22:09:23,235 [DEBUG]   Filtered (not relevant): Trump signs major veterans’ bill: Some disabled veterans may get extra $27,000 a
+2026-12-28 22:09:23,236 [DEBUG]   Filtered (not relevant): 'It looked like a fumble': Joe Brady addresses controversial Bills-Broncos play
+2026-12-28 22:09:23,236 [DEBUG]   Filtered (not relevant): Bills could have No. 1 seed before they play in Miami. Joe Brady on if that woul
+2026-12-28 22:09:23,237 [DEBUG]   Filtered (not relevant): Pop legend’s ex dead at 55 after spinal tumor surgery
+2026-12-28 22:09:23,237 [INFO]   Relevant: Amazon’s best screen-free fitness bands are as low as $90 & selling like crazy f
+2026-12-28 22:09:23,237 [DEBUG]     → Keywords: resolution
+2026-12-28 22:09:26,284 [INFO]     Saved: CTX-NEWS-2026-00363 → CTX-NEWS-2026-00363.json
+2026-12-28 22:09:26,284 [DEBUG]   Filtered (not relevant): Bills may avoid facing Dolphins' starting quarterback next week
+2026-12-28 22:09:26,284 [DEBUG]   Filtered (not relevant): Fights reported at multiple malls day after Christmas, including one involving 2
+2026-12-28 22:09:26,285 [DEBUG]   Filtered (not relevant): Trump accuses Cuba of funding Black Lives Matter in Minnesota after US airstrike
+2026-12-28 22:09:26,285 [DEBUG]   Filtered (not relevant): Want to read more books in 2027? This $5 subscription deal could finally help yo
+2026-12-28 22:09:26,286 [DEBUG]   Filtered (not relevant): Starbucks' most viral drinks of 2026 include 2 fan favorites that are already of
+2026-12-28 22:09:26,286 [DEBUG]   Filtered (not relevant): Walmart finally has PS5 at $649 while other listings creep toward $1,000 - but n
+2026-12-28 22:09:26,287 [DEBUG]   Filtered (not relevant): Baked pasta with sausage, fennel and kale
+2026-12-28 22:09:26,288 [DEBUG]   Filtered (not relevant): Dreamy roasted potatoes
+2026-12-28 22:09:26,288 [DEBUG]   Filtered (not relevant): What grocery stores are open on New Year’s Eve 2026?
+2026-12-28 22:09:26,288 [DEBUG]   Filtered (not relevant): Computer glitch thinks 103-year-old man is a toddler, blocks driver’s license
+2026-12-28 22:09:26,289 [DEBUG]   Filtered (not relevant): Top-ranked sandwich chain adds new hot sub to lineup
+2026-12-28 22:09:26,289 [DEBUG]   Filtered (not relevant): Music icon dies at 55 after nearly 40-year career
+2026-12-28 22:09:26,290 [DEBUG]   Filtered (not relevant): 16-year-old girl fatally stabs father on Christmas in argument over phone: Flori
+2026-12-28 22:09:26,290 [DEBUG]   Filtered (not relevant): Syracuse man charged in shooting of man in Strathmore, police say
+2026-12-28 22:09:26,291 [DEBUG]   Filtered (not relevant): Woman gives birth on flight, and airline gives her baby an unexpected gift
+2026-12-28 22:09:26,291 [DEBUG]   Filtered (not relevant): Syracuse basketball weekly rankings: NET, WAB, KenPom, ACC stat leaders
+2026-12-28 22:09:26,291 [DEBUG]   Filtered (not relevant): Nonprofit settlement could spell up to $2.5K for victims
+2026-12-28 22:09:26,292 [DEBUG]   Filtered (not relevant): No cash? No problem. Mexican dentist accepts unusual payment for dental work
+2026-12-28 22:09:26,292 [DEBUG]   Filtered (not relevant): Prime Video is starting the new year with streaming subscriptions as low as $0.9
+2026-12-28 22:09:26,292 [DEBUG]   Filtered (not relevant): Beloved chef’s namesake restaurant to reopen after being closed for 14 years
+2026-12-28 22:09:26,293 [DEBUG]   Filtered (not relevant): Disney has pulled off something its movie rivals have not yet done in 2026
+2026-12-28 22:09:26,294 [INFO] News Scanner Run — 2026-12-28 22:09
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 3
+Filtered (not relevant): 47
+Errors: 0
+
+New records:
+  • Syracuse police solve 44-year-old murder case, family says
+  • National Grid seeks another Upstate rate hike as affordability concerns mount
+  • Amazon’s best screen-free fitness bands are as low as $90 & selling like crazy f
+
