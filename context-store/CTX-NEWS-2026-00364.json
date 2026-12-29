@@ -1,0 +1,48 @@
+{
+  "record_id": "CTX-NEWS-2026-00364",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/crime/2026/12/four-people-displaced-by-house-fire-overnight-in-syracuse.html",
+  "publication_date": "2026-12-29",
+  "capture_date": "2026-12-29T19:45:14Z",
+  "title": "Four people displaced by house fire overnight in Syracuse",
+  "summary": "A residential fire in Syracuse's North Valley neighborhood on the morning of December 29, 2026 displaced four people and caused significant structural damage. The Syracuse Fire Department responded to the incident. This represents a routine emergency services event with potential implications for housing stability and disaster response coordination.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "fire",
+    "emergency-services",
+    "housing",
+    "residents",
+    "neighborhood-services"
+  ],
+  "department_refs": [
+    "Syracuse Fire Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "North Valley",
+      "type": "system",
+      "canonical_id": null
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "No mechanical dollar amounts or investigation indicators detected",
+    "Article focuses on emergency response rather than systemic issues or policy implications",
+    "Geographic reference (North Valley neighborhood) may warrant GIS/neighborhood services follow-up for displacement support services",
+    "No budget, procurement, or administrative action signals present",
+    "Date format validated as 2026-12-29",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
