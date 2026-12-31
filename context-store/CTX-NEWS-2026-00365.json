@@ -1,0 +1,60 @@
+{
+  "record_id": "CTX-NEWS-2026-00365",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/news/2026/12/animal-cruelty-officers-investigate-dead-and-feral-cats-found-in-vacant-syracuse-home.html",
+  "publication_date": "2026-12-31",
+  "capture_date": "2026-12-31T19:39:35Z",
+  "title": "Animal cruelty officers investigate dead and feral cats found in vacant Syracuse home",
+  "summary": "Animal cruelty officers from the Syracuse Police Department are investigating a vacant home on Syracuse's South Side where multiple dead cats were discovered and feral cats were found living. The case involves potential animal welfare violations and suggests coordination between police and animal control services regarding property conditions and animal welfare in residential areas.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "police",
+    "investigation",
+    "complaint",
+    "animal-welfare",
+    "PROVISIONAL:animal-cruelty",
+    "code-enforcement",
+    "neighborhood-services",
+    "residents"
+  ],
+  "department_refs": [
+    "Syracuse Police Department"
+  ],
+  "entity_refs": [
+    {
+      "name": "Greta Stuckey",
+      "type": "person",
+      "canonical_id": "PERSON-GRETA-STUCKEY"
+    },
+    {
+      "name": "Syracuse Police Department",
+      "type": "organization",
+      "canonical_id": "ORG-SPD"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "critical",
+  "political_signal": {
+    "signal_type": "constituent_pressure",
+    "description": "Public reporting of animal welfare crisis in vacant residential property suggests potential gaps in vacant property monitoring, animal control responsiveness, or neighborhood quality-of-life concerns that may warrant CIO attention for data tracking or digital service improvements.",
+    "confidence": "medium"
+  },
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article focuses on police/animal control investigation rather than technology or innovation angle",
+    "No specific CIO-relevant systems, infrastructure, or digital initiatives mentioned",
+    "Potential downstream relevance: vacant property tracking systems, 311 complaint data, GIS mapping of problem properties",
+    "Date appears to be future-dated (2026-12-31); may be test data or requires verification",
+    "Enriched by Claude (claude-haiku-4-5-20251001)",
+    "Tag warning: Unknown tag 'animal-welfare' not in taxonomy"
+  ],
+  "last_relevance_update": null
+}

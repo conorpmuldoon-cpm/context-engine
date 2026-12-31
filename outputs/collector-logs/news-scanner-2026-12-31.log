@@ -1,0 +1,77 @@
+2026-12-31 19:39:30,117 [INFO] ============================================================
+2026-12-31 19:39:30,117 [INFO] News Scanner starting
+2026-12-31 19:39:30,119 [INFO] Fetching: Syracuse.com Politics
+2026-12-31 19:39:30,490 [INFO]   50 new articles from Syracuse.com Politics
+2026-12-31 19:39:30,490 [INFO] Fetching: Syracuse.com Government
+2026-12-31 19:39:30,629 [INFO]   0 new articles from Syracuse.com Government
+2026-12-31 19:39:30,629 [INFO] Fetching: Syracuse.com Local
+2026-12-31 19:39:30,761 [INFO]   0 new articles from Syracuse.com Local
+2026-12-31 19:39:30,762 [INFO] Fetching: Syracuse.com Main
+2026-12-31 19:39:30,902 [INFO]   0 new articles from Syracuse.com Main
+2026-12-31 19:39:30,903 [INFO] Total unique articles across all feeds: 50
+2026-12-31 19:39:30,903 [INFO] New articles (not previously processed): 50
+2026-12-31 19:39:30,960 [DEBUG]   Filtered (not relevant): Taking GLP-1 drugs? Researchers flag a possible medication concern
+2026-12-31 19:39:30,961 [DEBUG]   Filtered (not relevant): Thousands of Pentagon workers losing access to military discount grocery stores
+2026-12-31 19:39:30,961 [DEBUG]   Filtered (not relevant): Country music’s most shocking deaths of 2026: A shooting, a helicopter crash and
+2026-12-31 19:39:30,961 [DEBUG]   Filtered (not relevant): Dear Abby top column of 2026: Please, someone help my bedridden neighbor. His cr
+2026-12-31 19:39:30,962 [DEBUG]   Filtered (not relevant): Restaurant chain that had almost 900 locations in 2007 will open 2027 with only 
+2026-12-31 19:39:30,962 [DEBUG]   Filtered (not relevant): KY UPS worker accused of stealing 400 iPhones worth more than $300,000
+2026-12-31 19:39:30,963 [INFO]   Relevant: Animal cruelty officers investigate dead and feral cats found in vacant Syracuse
+2026-12-31 19:39:30,963 [DEBUG]     → Departments: Syracuse Police Department
+2026-12-31 19:39:30,963 [DEBUG]     → Keywords: syracuse police
+2026-12-31 19:39:35,230 [WARNING]     Tag issue: Unknown tag 'animal-welfare' not in taxonomy
+2026-12-31 19:39:35,263 [INFO]     Saved: CTX-NEWS-2026-00365 → CTX-NEWS-2026-00365.json
+2026-12-31 19:39:35,265 [DEBUG]   Filtered (not relevant): Spicy clam pasta with garlicky bread crumbs
+2026-12-31 19:39:35,266 [DEBUG]   Filtered (not relevant): Peppered steak with green olive salsa verde
+2026-12-31 19:39:35,267 [DEBUG]   Filtered (not relevant): Bills vs. Dolphins predictions, odds and best bets as James Cook chases franchis
+2026-12-31 19:39:35,268 [DEBUG]   Filtered (not relevant): A mystery virus is worrying Americans. Doctors say the answer may be familiar
+2026-12-31 19:39:35,268 [DEBUG]   Filtered (not relevant): Country music stars who fans might not see again after 2026
+2026-12-31 19:39:35,269 [DEBUG]   Filtered (not relevant): Best Buy has 75-inch QLED Fire TV for under $400 —  but the deal is ending soon
+2026-12-31 19:39:35,270 [DEBUG]   Filtered (not relevant): Kalshi extends $55 New Year’s Eve promo code “SYRACUSE” for Thursday Night Footb
+2026-12-31 19:39:35,270 [DEBUG]   Filtered (not relevant): 2-year-old falls out of moving Florida daycare van after door flies open
+2026-12-31 19:39:35,270 [DEBUG]   Filtered (not relevant): The iconic fast-food sandwich Jack Black says tastes better than Michelin-starre
+2026-12-31 19:39:35,271 [DEBUG]   Filtered (not relevant): From 4,000 steaks to 2,000 balloons: Inside New Year's Eve, Turning Stone's bigg
+2026-12-31 19:39:35,271 [DEBUG]   Filtered (not relevant): Country star announces death of beloved family member: ‘Rest easy, my sweet boy’
+2026-12-31 19:39:35,272 [DEBUG]   Filtered (not relevant): Mattydale man dies in fiery crash on Thruway in Van Buren
+2026-12-31 19:39:35,272 [DEBUG]   Filtered (not relevant): Former Syracuse coordinator Jeff Nixon will join ACC opponent on SU’s schedule (
+2026-12-31 19:39:35,272 [DEBUG]   Filtered (not relevant): One Bills teammate is enjoying the CFP a lot more than the other
+2026-12-31 19:39:35,273 [DEBUG]   Filtered (not relevant): ‘Bridgerton’ sets season 5 premiere date — see when the beloved Netflix series r
+2026-12-31 19:39:35,273 [DEBUG]   Filtered (not relevant): Is Walmart open on New Year’s Day 2027? Store hours & more
+2026-12-31 19:39:35,273 [DEBUG]   Filtered (not relevant): Country music’s golden generation was rocked by death in 2026
+2026-12-31 19:39:35,273 [DEBUG]   Filtered (not relevant): Kashmir avalanche kills 65 in remote Himalayan village
+2026-12-31 19:39:35,274 [DEBUG]   Filtered (not relevant): Cuba’s drones could not reach US mainland, CIA says, contradicting Trump claims 
+2026-12-31 19:39:35,274 [DEBUG]   Filtered (not relevant): Site with ancient mounds, earth lodge becomes America’s newest national park
+2026-12-31 19:39:35,274 [DEBUG]   Filtered (not relevant): NFL quarterback suspended for final 2 games of the season
+2026-12-31 19:39:35,275 [DEBUG]   Filtered (not relevant): Mom of 7 in Arizona called herself a ‘10/10’ before alleged stabbing of blind hu
+2026-12-31 19:39:35,275 [DEBUG]   Filtered (not relevant): Country music stars who got married in 2026: These singers are off the market
+2026-12-31 19:39:35,275 [DEBUG]   Filtered (not relevant): Dear Annie: My husband’s woodworking masterpiece has one literally painful flaw
+2026-12-31 19:39:35,275 [DEBUG]   Filtered (not relevant): Is Costco open on New Year’s Day 2027? Store hours for Jan. 1 & more
+2026-12-31 19:39:35,276 [DEBUG]   Filtered (not relevant): The Gatsby-inspired Bartesian Cocktail Maker is $150 off at Amazon, and you’ll u
+2026-12-31 19:39:35,276 [DEBUG]   Filtered (not relevant): Mold, spoiled food cited in Onondaga County restaurant checks
+2026-12-31 19:39:35,277 [DEBUG]   Filtered (not relevant): A Facebook Marketplace buyer wasn't who they seemed, CA police say
+2026-12-31 19:39:35,277 [DEBUG]   Filtered (not relevant): Bills teammates aren't holding back after overlooked teammate misses Pro Bowl ro
+2026-12-31 19:39:35,277 [DEBUG]   Filtered (not relevant): Over 1,254 flights delayed, 94 canceled amid widespread U.S. travel disruptions
+2026-12-31 19:39:35,277 [DEBUG]   Filtered (not relevant): Gas prices for 12/31/26: What are drivers paying to end 2026?
+2026-12-31 19:39:35,278 [DEBUG]   Filtered (not relevant): Soap opera star files for divorce after eight months of marriage, wife claims he
+2026-12-31 19:39:35,278 [DEBUG]   Filtered (not relevant): Beloved actor from classic TV shows dies at 99
+2026-12-31 19:39:35,278 [DEBUG]   Filtered (not relevant): Syracuse.com’s weekly boys hockey rankings (through Dec. 30): New No. 1 heading 
+2026-12-31 19:39:35,279 [DEBUG]   Filtered (not relevant): Meta AI chief predicted humans could be replaced. His leaked words spark backlas
+2026-12-31 19:39:35,279 [DEBUG]   Filtered (not relevant): Country music singers who were arrested in 2026: These stars were behind bars
+2026-12-31 19:39:35,279 [DEBUG]   Filtered (not relevant): Beloved singer mourns heartbreaking family loss
+2026-12-31 19:39:35,280 [DEBUG]   Filtered (not relevant): Experts release Bengals vs. Ravens prediction ahead of Thursday Night Football o
+2026-12-31 19:39:35,280 [DEBUG]   Filtered (not relevant): Florida boy wakes up to find intruder wearing his clothes in bed
+2026-12-31 19:39:35,281 [DEBUG]   Filtered (not relevant): Man stabbed on Marshall Street left bloody trail as he walked to nearby hospital
+2026-12-31 19:39:35,281 [DEBUG]   Filtered (not relevant): Miss Manners: It feels like the dinner host is working too hard to enjoy the mea
+2026-12-31 19:39:35,281 [DEBUG]   Filtered (not relevant): Country music groups that said goodbye in 2026
+2026-12-31 19:39:35,282 [DEBUG]   Filtered (not relevant): CNY Holiday Classic morning indoor track and field results by team
+2026-12-31 19:39:35,283 [INFO] News Scanner Run — 2026-12-31 19:39
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • Animal cruelty officers investigate dead and feral cats found in vacant Syracuse
+
