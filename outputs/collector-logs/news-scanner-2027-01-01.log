@@ -1,0 +1,75 @@
+2027-01-01 19:36:13,545 [INFO] ============================================================
+2027-01-01 19:36:13,545 [INFO] News Scanner starting
+2027-01-01 19:36:13,547 [INFO] Fetching: Syracuse.com Politics
+2027-01-01 19:36:13,911 [INFO]   50 new articles from Syracuse.com Politics
+2027-01-01 19:36:13,912 [INFO] Fetching: Syracuse.com Government
+2027-01-01 19:36:14,152 [INFO]   0 new articles from Syracuse.com Government
+2027-01-01 19:36:14,152 [INFO] Fetching: Syracuse.com Local
+2027-01-01 19:36:14,360 [INFO]   0 new articles from Syracuse.com Local
+2027-01-01 19:36:14,361 [INFO] Fetching: Syracuse.com Main
+2027-01-01 19:36:14,621 [INFO]   0 new articles from Syracuse.com Main
+2027-01-01 19:36:14,621 [INFO] Total unique articles across all feeds: 50
+2027-01-01 19:36:14,621 [INFO] New articles (not previously processed): 50
+2027-01-01 19:36:14,755 [DEBUG]   Filtered (not relevant): 1990s cult classic star dead at 60: ‘I cry four times a day’
+2027-01-01 19:36:14,756 [DEBUG]   Filtered (not relevant): Latest on Rose Bowl postponement: What you need to know
+2027-01-01 19:36:14,756 [DEBUG]   Filtered (not relevant): Syracuse.com’s weekly winter girls volleyball rankings (through Dec. 31): 2 newc
+2027-01-01 19:36:14,757 [DEBUG]   Filtered (not relevant): Dear Annie: Here's to a year of small victories, quiet joys and unwavering hope
+2027-01-01 19:36:14,757 [INFO]   Relevant: Former SU professor caught with child porn was also Cub Scout leader at Manlius 
+2027-01-01 19:36:14,757 [DEBUG]     → Entities: Syracuse University
+2027-01-01 19:36:19,423 [INFO]     Saved: CTX-NEWS-2027-00001 → CTX-NEWS-2027-00001.json
+2027-01-01 19:36:19,423 [DEBUG]   Filtered (not relevant): Syracuse, Georgia Tech meet after dropping ACC openers: 4 keys to the game
+2027-01-01 19:36:19,424 [DEBUG]   Filtered (not relevant): Cotton Bowl Classic: How to watch Notre Dame vs. Iowa in CFP quarterfinal for fr
+2027-01-01 19:36:19,424 [DEBUG]   Filtered (not relevant): Miss Manners: Is there a time I can skip the thank-you note and remain polite?
+2027-01-01 19:36:19,424 [DEBUG]   Filtered (not relevant): Syracuse’s snowfall this winter is among the lowest in nearly a century
+2027-01-01 19:36:19,425 [DEBUG]   Filtered (not relevant): The Ojibwe origin story behind America’s most recognized Native symbol
+2027-01-01 19:36:19,425 [DEBUG]   Filtered (not relevant): Famous music group’s co-founder dies at 73: ‘Our beloved brother’
+2027-01-01 19:36:19,425 [DEBUG]   Filtered (not relevant): Mortgages in this CNY metro grew faster than almost anywhere in the US
+2027-01-01 19:36:19,425 [DEBUG]   Filtered (not relevant): When does season 2 of ‘Heated Rivalry’ come out?
+2027-01-01 19:36:19,426 [DEBUG]   Filtered (not relevant): NFL announcer rankings reveal surprising winners, losers and Tom Brady’s rise
+2027-01-01 19:36:19,426 [DEBUG]   Filtered (not relevant): Asking Eric: I hate confrontation, but my friend leaves me out of introductions 
+2027-01-01 19:36:19,426 [DEBUG]   Filtered (not relevant): Why wasn’t ‘Rockin’ New Year’s Eve’ on TV? Some stations skip Ryan Seacrest broa
+2027-01-01 19:36:19,427 [DEBUG]   Filtered (not relevant): NFL fans call for Al Michaels to retire after his reaction to a wild touchdown
+2027-01-01 19:36:19,427 [DEBUG]   Filtered (not relevant): Sophie Burrows celebrates birthday and more in return to Syracuse: ‘Definitely w
+2027-01-01 19:36:19,427 [DEBUG]   Filtered (not relevant): From neighborhood taverns to fine dining: CNY’s best restaurants of 2026
+2027-01-01 19:36:19,428 [DEBUG]   Filtered (not relevant): SU sports stories and moments that mattered most in 2026 and early takes on 2027
+2027-01-01 19:36:19,428 [DEBUG]   Filtered (not relevant): Passenger burned by charger on United flight. Why federal officials are investig
+2027-01-01 19:36:19,428 [DEBUG]   Filtered (not relevant): Holiday bakers are frustrated with Hershey's Kisses. Here's why
+2027-01-01 19:36:19,429 [DEBUG]   Filtered (not relevant): Dear Doctor: When low sodium levels are worth worrying about
+2027-01-01 19:36:19,429 [DEBUG]   Filtered (not relevant): Today’s horoscope: Gemini - Acting prematurely sets off alarms (Jan. 1, 2027)
+2027-01-01 19:36:19,429 [DEBUG]   Filtered (not relevant): Why is the Rose Bowl Parade postponed?
+2027-01-01 19:36:19,430 [DEBUG]   Filtered (not relevant): Country singer’s ex-wife speaks out after his third marriage ends in just 7 mont
+2027-01-01 19:36:19,430 [DEBUG]   Filtered (not relevant): What’s on Kenny’s Mind: Central New York high school sports stories that defined
+2027-01-01 19:36:19,430 [DEBUG]   Filtered (not relevant): Co-pilot accused of trying to crash passenger jet in Israel faces trial after te
+2027-01-01 19:36:19,431 [DEBUG]   Filtered (not relevant): New laws for NY in 2027: AI limits, worker protections and curbing fees for cars
+2027-01-01 19:36:19,431 [DEBUG]   Filtered (not relevant): Dear Abby: I was minding my own business when an angry stranger decided I caused
+2027-01-01 19:36:19,431 [DEBUG]   Filtered (not relevant): A Lake Tahoe hospitality veteran fell in love with a crumbling Thousand Islands 
+2027-01-01 19:36:19,432 [DEBUG]   Filtered (not relevant): Which Syracuse legend can match Ryan Moesch’s 29 and 30 points in back-to-back g
+2027-01-01 19:36:19,432 [DEBUG]   Filtered (not relevant): Perijove COVID variant is spreading fast. What doctors say about symptoms and ri
+2027-01-01 19:36:19,432 [DEBUG]   Filtered (not relevant): Country music singers who died in 2026: The legends and stars we lost
+2027-01-01 19:36:19,432 [DEBUG]   Filtered (not relevant): Military lasers could destroy drones near nuclear sites, but rain poses a proble
+2027-01-01 19:36:19,433 [DEBUG]   Filtered (not relevant): Boeing jets face new FAA inspections after cracks found in wings. What to know
+2027-01-01 19:36:19,433 [DEBUG]   Filtered (not relevant): Man reportedly stabbed outside Clay apartment complex on New Year’s Eve
+2027-01-01 19:36:19,433 [DEBUG]   Filtered (not relevant): LEGO just marked down dozens of sets by up to 50% off during end-of-year sale
+2027-01-01 19:36:19,434 [DEBUG]   Filtered (not relevant): Nostradamus’ prophecies for 2027: Financial crash, fires and political uprising
+2027-01-01 19:36:19,434 [DEBUG]   Filtered (not relevant): Former CBA star reaches contract for return to Syracuse football
+2027-01-01 19:36:19,434 [DEBUG]   Filtered (not relevant): Syracuse women’s basketball drops 2nd straight game in New Year’s Eve loss to No
+2027-01-01 19:36:19,435 [DEBUG]   Filtered (not relevant): Syracuse women’s basketball box score vs. North Carolina
+2027-01-01 19:36:19,435 [DEBUG]   Filtered (not relevant): Upstate NY man faces felony after 2-county pursuit, crashing into police car, tr
+2027-01-01 19:36:19,435 [DEBUG]   Filtered (not relevant): How to watch Knicks vs. Suns NBA on New Year’s Eve for FREE
+2027-01-01 19:36:19,436 [DEBUG]   Filtered (not relevant): Planet Fitness hours: Is the gym open on New Year’s Day?
+2027-01-01 19:36:19,436 [DEBUG]   Filtered (not relevant): 'Dexter: Resurrection' Season 2 finale: How to watch free tonight
+2027-01-01 19:36:19,436 [DEBUG]   Filtered (not relevant): How to watch ‘Dick Clark’s New Year’s Rockin’ Eve 2027’ free: Time, channel, fre
+2027-01-01 19:36:19,437 [DEBUG]   Filtered (not relevant): Woman, 38, found dead after Upstate NY house fire
+2027-01-01 19:36:19,437 [DEBUG]   Filtered (not relevant): How to watch Anderson Cooper, Andy Cohen on ‘NYE Live’ 2027 tonight free without
+2027-01-01 19:36:19,437 [DEBUG]   Filtered (not relevant): Polymarket Promo Code “CUSE” launches $25 bonus for Ravens-Bengals on New Year’s
+2027-01-01 19:36:19,439 [INFO] News Scanner Run — 2027-01-01 19:36
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • Former SU professor caught with child porn was also Cub Scout leader at Manlius 
+
