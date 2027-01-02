@@ -1,0 +1,76 @@
+2027-01-02 18:00:21,389 [INFO] ============================================================
+2027-01-02 18:00:21,389 [INFO] News Scanner starting
+2027-01-02 18:00:21,391 [INFO] Fetching: Syracuse.com Politics
+2027-01-02 18:00:22,001 [INFO]   50 new articles from Syracuse.com Politics
+2027-01-02 18:00:22,001 [INFO] Fetching: Syracuse.com Government
+2027-01-02 18:00:22,350 [INFO]   0 new articles from Syracuse.com Government
+2027-01-02 18:00:22,350 [INFO] Fetching: Syracuse.com Local
+2027-01-02 18:00:22,642 [INFO]   0 new articles from Syracuse.com Local
+2027-01-02 18:00:22,642 [INFO] Fetching: Syracuse.com Main
+2027-01-02 18:00:22,918 [INFO]   0 new articles from Syracuse.com Main
+2027-01-02 18:00:22,918 [INFO] Total unique articles across all feeds: 50
+2027-01-02 18:00:22,918 [INFO] New articles (not previously processed): 50
+2027-01-02 18:00:22,964 [DEBUG]   Filtered (not relevant): 1970s child actor dead at 60 after car accident
+2027-01-02 18:00:22,964 [DEBUG]   Filtered (not relevant): Oswego police seek public’s help finding missing runaway teen
+2027-01-02 18:00:22,965 [DEBUG]   Filtered (not relevant): Watch the Boston College vs. UNC men's basketball game live for free today
+2027-01-02 18:00:22,965 [DEBUG]   Filtered (not relevant): Syracuse kicker becomes 30th player from Orange football who plans to enter port
+2027-01-02 18:00:22,966 [DEBUG]   Filtered (not relevant): Watch Oregon Ducks vs. Penn State streaming live for free today
+2027-01-02 18:00:22,966 [DEBUG]   Filtered (not relevant): Beloved children’s retailer closed 4 stores on Christmas Eve, plans to shutter 1
+2027-01-02 18:00:22,967 [DEBUG]   Filtered (not relevant): Syracuse basketball vs. Georgia Tech: Live score, updates
+2027-01-02 18:00:22,967 [DEBUG]   Filtered (not relevant): How to watch Spartans vs. Corn Huskers basketball live for free today
+2027-01-02 18:00:22,968 [DEBUG]   Filtered (not relevant): Save money on your fitness resolutions: 3 popular studios are offering big new y
+2027-01-02 18:00:22,968 [INFO]   Relevant: This $90 Ninja Air Fryer deal might be the easiest way to stick to your New Year
+2027-01-02 18:00:22,968 [DEBUG]     → Keywords: resolution
+2027-01-02 18:00:25,921 [ERROR]     Schema error: Schema validation: [] should be non-empty
+2027-01-02 18:00:25,938 [INFO]     Saved: CTX-NEWS-2027-00002 → CTX-NEWS-2027-00002.json
+2027-01-02 18:00:25,938 [DEBUG]   Filtered (not relevant): Dear Annie: Soccer moms plan dinners, save seats, share laughs. I'm left out of 
+2027-01-02 18:00:25,939 [DEBUG]   Filtered (not relevant): Soccer star, 25, and 11-month-old son son killed in boating accident
+2027-01-02 18:00:25,939 [DEBUG]   Filtered (not relevant): Watch Syracuse vs. Georgia Tech streaming live for free today
+2027-01-02 18:00:25,940 [DEBUG]   Filtered (not relevant): How to watch the 2027 Rose Parade free today without cable: Time, channel, strea
+2027-01-02 18:00:25,940 [DEBUG]   Filtered (not relevant): Remembering the NASCAR stars who died in 2026
+2027-01-02 18:00:25,940 [DEBUG]   Filtered (not relevant): Miss Manners: Why would I apologize to a friend who was opening doors she should
+2027-01-02 18:00:25,941 [DEBUG]   Filtered (not relevant): Ask Mayo Clinic: Am I doing enough to ensure I have healthy bones as I age?
+2027-01-02 18:00:25,941 [DEBUG]   Filtered (not relevant): How to watch Ohio State vs. Iowa straming live for free today
+2027-01-02 18:00:25,942 [DEBUG]   Filtered (not relevant): Soap opera star’s wife claims she caught him cheating just months after their we
+2027-01-02 18:00:25,942 [DEBUG]   Filtered (not relevant): Country music stars and acts fans won’t see onstage in 2027
+2027-01-02 18:00:25,943 [DEBUG]   Filtered (not relevant): Asking Eric: How do I tell photo-obsessed seat neighbors I’m done doing this 'fa
+2027-01-02 18:00:25,943 [DEBUG]   Filtered (not relevant): Van Gogh’s famous painting splattered with red paint in bizarre protest; vandal 
+2027-01-02 18:00:25,943 [DEBUG]   Filtered (not relevant): Singer 42, suffers near-fatal heart attack after giving birth to twins
+2027-01-02 18:00:25,944 [DEBUG]   Filtered (not relevant): 11 television shows based on books premiering in 2027
+2027-01-02 18:00:25,944 [DEBUG]   Filtered (not relevant): Rock star to release new album against wife’s advice: ‘There is no point’
+2027-01-02 18:00:25,944 [DEBUG]   Filtered (not relevant): Actress on hit TV show for 20 years opens up about addiction, depression after s
+2027-01-02 18:00:25,945 [DEBUG]   Filtered (not relevant): Today’s horoscopes: Pisces - Living a healthy lifestyle is doable (Jan. 2, 2027)
+2027-01-02 18:00:25,945 [DEBUG]   Filtered (not relevant): Section III high school sports schedule for Jan. 2
+2027-01-02 18:00:25,945 [DEBUG]   Filtered (not relevant): Lightning strikes Norwegian Boeing 737 on New Year’s Eve. Did passengers land sa
+2027-01-02 18:00:25,946 [DEBUG]   Filtered (not relevant): Rock music stars who died in 2026: More than 130 gone
+2027-01-02 18:00:25,946 [DEBUG]   Filtered (not relevant): Baldwinsville senior’s sudden death devastates family and friends: ‘We are just 
+2027-01-02 18:00:25,946 [DEBUG]   Filtered (not relevant): American Airlines first-class passenger allegedly strips naked during flight
+2027-01-02 18:00:25,956 [DEBUG]   Filtered (not relevant): NY Ski Conditions for The Weekend of January 2, 2026
+2027-01-02 18:00:25,956 [DEBUG]   Filtered (not relevant): Actress reveals secret marriage in divorce post after 16 years together
+2027-01-02 18:00:25,957 [DEBUG]   Filtered (not relevant): Being nice to ChatGPT might change its answers, but will it save you from AI?
+2027-01-02 18:00:25,957 [DEBUG]   Filtered (not relevant): ‘Star Trek’ actress dies at 101
+2027-01-02 18:00:25,958 [DEBUG]   Filtered (not relevant): Wrestling stars who died in 2026: Legends and stars gone far too soon
+2027-01-02 18:00:25,958 [DEBUG]   Filtered (not relevant): Ollie’s opened 30-plus new stores nationwide
+2027-01-02 18:00:25,958 [DEBUG]   Filtered (not relevant): Dear Abby: He says we’ll get married eventually. 'Eventually' is taking forever
+2027-01-02 18:00:25,959 [DEBUG]   Filtered (not relevant): Dear Abby: My son’s family is being torn apart by a widow who won’t take steps t
+2027-01-02 18:00:25,959 [DEBUG]   Filtered (not relevant): Report ranks the best credit cards for next year
+2027-01-02 18:00:25,960 [DEBUG]   Filtered (not relevant): Nostradamus’ predictions for 2027: Economic collapse, fires and more
+2027-01-02 18:00:25,960 [DEBUG]   Filtered (not relevant): Beloved country musician steps away: ‘Just want to be consistently home with my 
+2027-01-02 18:00:25,960 [DEBUG]   Filtered (not relevant): R&B star asks for prayers after son’s death at 4: ‘Helping me get through this’
+2027-01-02 18:00:25,961 [DEBUG]   Filtered (not relevant): Pastor quits Kentucky church after backlash over what he preached about women
+2027-01-02 18:00:25,961 [DEBUG]   Filtered (not relevant): Beloved 2000s rock musician dies at 58: ‘Years of wrong treatments’
+2027-01-02 18:00:25,961 [DEBUG]   Filtered (not relevant): Remembering the country music stars who died in 2026
+2027-01-02 18:00:25,962 [DEBUG]   Filtered (not relevant): AR-15 bans face a Supreme Court test. What could change across America?
+2027-01-02 18:00:25,962 [DEBUG]   Filtered (not relevant): These 37 flights let travelers leave 2027 and arrive in 2026. Here’s why
+2027-01-02 18:00:25,962 [DEBUG]   Filtered (not relevant): Mega Millions numbers: Are you the lucky winner of Friday’s $110 million jackpot
+2027-01-02 18:00:25,964 [INFO] News Scanner Run — 2027-01-02 18:00
+==================================================
+Articles in feeds: 50
+New (not seen before): 50
+Saved as records: 1
+Filtered (not relevant): 49
+Errors: 0
+
+New records:
+  • This $90 Ninja Air Fryer deal might be the easiest way to stick to your New Year
+

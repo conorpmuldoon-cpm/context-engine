@@ -1,0 +1,46 @@
+{
+  "record_id": "CTX-NEWS-2027-00002",
+  "source_agent": "news_scanner",
+  "source_type": "news_article",
+  "source_url": "https://www.syracuse.com/shopping/2027/01/this-90-ninja-air-fryer-deal-might-be-the-easiest-way-to-stick-to-your-new-years-resolution.html",
+  "publication_date": "2027-01-02",
+  "capture_date": "2027-01-02T18:00:25Z",
+  "title": "This $90 Ninja Air Fryer deal might be the easiest way to stick to your New Year’s resolution",
+  "summary": "A consumer product promotion article about a Ninja Air Fryer sale. Not relevant to City of Syracuse municipal operations, policy, budget, or innovation initiatives.",
+  "raw_content": null,
+  "transcript_ref": null,
+  "topic_tags": [
+    "announcement"
+  ],
+  "department_refs": [],
+  "entity_refs": [
+    {
+      "name": "Kohl's",
+      "type": "organization",
+      "canonical_id": "ORG-KOHLS"
+    },
+    {
+      "name": "Jessica Day",
+      "type": "person",
+      "canonical_id": "PERSON-JESSICA-DAY"
+    }
+  ],
+  "speakers": null,
+  "speaker_confidence": null,
+  "sentiment": "neutral",
+  "political_signal": null,
+  "freshness_class": "short",
+  "cluster_ids": [],
+  "engagement_relevance": [],
+  "feedback": null,
+  "schema_version": "1.0.0",
+  "librarian_version": "1.0.0-auto",
+  "processing_notes": [
+    "Article is consumer/retail news content with no municipal relevance",
+    "Published on syracuse.com but concerns commercial product marketing, not City operations or policy",
+    "No connection to Syracuse CIO mandate, digital services, innovation initiatives, or municipal governance",
+    "Recommend filtering similar commercial/lifestyle content from municipal analysis pipeline",
+    "Enriched by Claude (claude-haiku-4-5-20251001)"
+  ],
+  "last_relevance_update": null
+}
