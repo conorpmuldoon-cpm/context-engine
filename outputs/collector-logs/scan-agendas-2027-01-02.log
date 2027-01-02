@@ -1,0 +1,16 @@
+2027-01-02 18:39:47,049 [INFO] === Agenda Scanner  — 2027 ===
+2027-01-02 18:39:47,050 [INFO] Already processed: 15 agendas
+2027-01-02 18:39:47,158 [INFO] Fetching agenda listing page for 2027...
+2027-01-02 18:39:53,244 [INFO]   Found 6 meeting page(s) for 2027
+2027-01-02 18:39:56,134 [DEBUG]   2027-01-25 Common Council Regular Meeting: no agenda PDF found
+2027-01-02 18:39:58,976 [DEBUG]   2027-01-25 Common Council Study Session: no agenda PDF found
+2027-01-02 18:40:01,704 [DEBUG]   2027-01-20 Common Council Study Session: no agenda PDF found
+2027-01-02 18:40:05,006 [DEBUG]   2027-01-11 Common Council Regular Meeting: no agenda PDF found
+2027-01-02 18:40:07,895 [DEBUG]   2027-01-11 Common Council Study Session: no agenda PDF found
+2027-01-02 18:40:10,772 [DEBUG]   2027-01-06 Common Council Study Session: no agenda PDF found
+2027-01-02 18:40:10,772 [INFO] 
+==================================================
+2027-01-02 18:40:10,773 [INFO] AGENDA SCANNER SUMMARY 
+2027-01-02 18:40:10,773 [INFO]   Meeting pages checked: 6
+2027-01-02 18:40:10,773 [INFO]   New agendas parsed: 0
+2027-01-02 18:40:10,773 [INFO]   Skipped (already processed or no PDF): 6
