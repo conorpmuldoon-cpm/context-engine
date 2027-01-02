@@ -1,0 +1,24 @@
+2027-01-02 18:20:43,293 [INFO] ============================================================
+2027-01-02 18:20:43,293 [INFO] Website Monitor starting
+2027-01-02 18:20:43,983 [INFO] Scanning: News (https://www.syr.gov/News)
+2027-01-02 18:20:43,983 [INFO]   Navigating to https://www.syr.gov/News
+2027-01-02 18:20:48,427 [INFO]   Found 10 article links in News
+2027-01-02 18:20:53,427 [DEBUG]   Fetching: https://www.syr.gov/News/Traffic-Infrastructure-News/Traffic-and-Infrastructure-2027/2027-01-02-Infrastructure-News-950-AM
+2027-01-02 18:21:04,825 [INFO]     Saved: CTX-WEB-2027-00001 → CTX-WEB-2027-00001.json
+2027-01-02 18:21:04,825 [INFO] Scanning: Announcements (https://www.syr.gov/Announcements)
+2027-01-02 18:21:04,825 [INFO]   Navigating to https://www.syr.gov/Announcements
+2027-01-02 18:21:07,788 [INFO]   Found 0 article links in Announcements
+2027-01-02 18:21:12,788 [INFO] Scanning: Public Notices (https://www.syr.gov/Public-Notices)
+2027-01-02 18:21:12,788 [INFO]   Navigating to https://www.syr.gov/Public-Notices
+2027-01-02 18:21:15,827 [INFO]   Found 0 article links in Public Notices
+2027-01-02 18:21:20,884 [INFO] Website Monitor Run — 2027-01-02 18:21
+==================================================
+Sections scanned: 3
+New pages found: 1
+Saved as records: 1
+Already processed: 9
+Errors: 0
+
+New records:
+  • City of Syracuse Announces Natural Christmas Tree Collection in Jan.
+
